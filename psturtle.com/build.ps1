@@ -19,7 +19,17 @@ $Root = $PSScriptRoot
 )
 
 # Push into the script root directory
-if ($PSScriptRoot) { Push-Location $PSScriptRoot }
+if ($PSScriptRoot) {
+    Push-Location $PSScriptRoot
+
+    $parentModule = $PSScriptRoot | 
+        Split-Path | 
+        Get-ChildItem -Filter *.psd1 | 
+        Select-String ModuleVersion
+    if ($parentModule.Path) {
+        Import-Module $parentModule.Path -PassThru | Out-Host
+    }
+}
 
 # Creation of a sitewide object to hold configuration information.
 $Site = [Ordered]@{}
