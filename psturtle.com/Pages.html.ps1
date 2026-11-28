@@ -12,6 +12,7 @@ if (-not $page) {$page = [Ordered]@{}}
 
 $title = $page.Title = 'Turtles in a Page'
 
+$content = @(
 🐢 markdown "# $title"
 
 🐢 markdown "## Writing Websites with Turtle"
@@ -112,3 +113,13 @@ $(🐢 element '<h1 class="big">Big</h1>')
 ~~~
 
 "@
+)
+
+if ($env:GITHUB_WORKFLOW) {
+    "Turles $($content.Length) in a webpage" | Out-Host
+}
+
+@(foreach ($item in $content) {
+    $item.ToString()
+}) -join [Environment]::NewLine
+
