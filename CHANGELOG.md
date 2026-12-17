@@ -12,6 +12,7 @@
 * Turtles in a Webpage
   * `Turtle.get/set_Element` fragment and style support ( Fixes #410, Fixes #414 )
   * `Turtle.get/set_CSS` ( Fixes #401 )
+  * `Turtle.Palette` ( Fixes #413 )
   * `Save-Turtle` now saves Markdown, HTML, and CSS ( re #396, re #248, re #401 )
 * Curvy Turtles
   * `Turtle.StepCurve` `Turtle.Curvature` `Turtle.CurveType` ( Fixes #399, Fixes #408 )
@@ -28,6 +29,7 @@
   * `Turtle.Step(0,0)` is still a step ( Fixes #417 )
   * `Turtle.Go` (Fixes #392 ) Improving empty argument handling
   * Fixing History ( Fixes #390 )
+  * `Turtle.set_PathData` ( Fixes #389 )  
 * New Examples
   * `TurtleMonotile` example ( Fixes #416 )
   * `CurvyTurtles` example
