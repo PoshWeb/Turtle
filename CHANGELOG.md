@@ -1,3 +1,40 @@
+## Turtle 0.2.3:
+
+* New Shapes
+  * `Turtle.tri` ( Fixes #386 )
+  * `Turtle.bloom` ( Fixes #388 )
+  * `Turtle.tritri/triagon` ( Fixes #387 )
+  * `Turtle.PolarEquation` (Fixes #100)
+  * `Turtle.Rose` (Fixes #101)
+  * `Turtle.KrishnaAnklets` ( Fixes #412 )
+* Custom Functions
+  * `Turtle.To` ( Fixes #328 )
+* Turtles in a Webpage
+  * `Turtle.get/set_Element` fragment and style support ( Fixes #410, Fixes #414 )
+  * `Turtle.get/set_CSS` ( Fixes #401 )
+  * `Save-Turtle` now saves Markdown, HTML, and CSS ( re #396, re #248, re #401 )
+* Curvy Turtles
+  * `Turtle.StepCurve` `Turtle.Curvature` `Turtle.CurveType` ( Fixes #399, Fixes #408 )
+* Plurals and Pictographs ( Fixes #418 )
+* OFS Improvements (Fixes #383)
+* Turtle Action attribution improvement ( re #66 )
+* Turtle.js improvements:
+  * `turtle.js.rhombus` ( Fixes #406 )
+  * `turtle.js.star` ( Fixes #405 )
+  * `turtle.js.square` ( Fixes #404 )
+  * `turtle.js.jump` ( Fixes #403 )
+  * `turtle.js.backward` ( Fixes #402 )
+* Miscellaneous Improvements:
+  * `Turtle.Step(0,0)` is still a step ( Fixes #417 )
+  * `Turtle.Go` (Fixes #392 ) Improving empty argument handling
+  * Fixing History ( Fixes #390 )
+* New Examples
+  * `TurtleMonotile` example ( Fixes #416 )
+  * `CurvyTurtles` example
+  * Over 50 new examples on `Get-Turtle`
+
+---
+
 ## Turtle 0.2.2:
 
 * New Shapes:  
