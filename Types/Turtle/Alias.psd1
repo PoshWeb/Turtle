@@ -4,6 +4,7 @@
     a = 'Arc'
     c = 'CubicBezierCurve'
     l = 'Step'
+    t = 'StepCurve'
     h = 'HorizontalLine'
     q = 'QuadraticBezierCurve'
     s = 'BezierCurve'
@@ -22,7 +23,10 @@
     fd = 'Forward'
     lt = 'Left'
     rt = 'Right'
-    bk = 'Backward' 
+    bk = 'Backward'
+    
+    # Turtle Community Names
+    triagon = 'triti'
     
     # Python Turtle Compatibility
     SetPos = 'GoTo'
@@ -64,7 +68,12 @@
     Arguments = 'ArgumentList'
     Args = 'ArgumentList'
     Argument = 'ArgumentList'
+    Attributes = 'Attribute'
+    PathAttributes = 'PathAttribute'
+    TextAttributes = 'TextAttribute'
+    SVGAttributes = 'SVGAttribute'
     Keyframes = 'Keyframe'
+    '@Keyframes' = 'Keyframe'
     Styles = 'Style'
     Spoke = 'Spokes'
     Stick = 'Sticks'
@@ -86,11 +95,42 @@
     SierpińskiTriangle = 'SierpinskiTriangle'
     SierpińskiArrowHeadCurve = 'SierpinskiArrowHeadCurve'
     SierpińskiSquareCurve = 'SierpinskiSquareCurve'
-    SierpińskiCurve = 'SierpinskiCurve'    
+    SierpińskiCurve = 'SierpinskiCurve'
 
     Bezier = 'BezierCurve'
     Cubic = 'CubicBezierCurve'
 
     # Shortened fractal names
     Terdragon = 'TerdragonCurve'
+
+    # Symbols             
+    '⭘' = 'Circle'            # 🐢 ⭘ 1
+    '▯' = 'Rectangle'         # 🐢 ▯ 1
+    '□'  = 'Square'            # 🐢 □ 1
+    '∠' = 'Rotate'         # Angle should be rotate
+    '⦣' = 'Left'           # Reversed angle should be reversed rotation
+    '△' = 'Tri'            # Equilateral triangle should be `Tri`
+    '⭢' = 'Forward'        # Forward should be `.Forward`
+    '⭠' = 'Backward'       # Backward should be `.Backward`
+    '⊿' = 'RightTriangle'      # 🐢 ⊿ -1 -1
+    '⟁' = 'SierpinskiTriangle'
+    '🕸' = 'Spiderweb'
+    '☆' = 'Star'       # 🐢 ☆ 1 5
+    '⬡' = 'Polygon'    # 🐢 ⬡ 1 6
+    '⚘' = 'Flower'
+    '⌒'  = 'Arc'
+    '⪦'  = 'CircleArc' # 🐢 ⦣ 30 ⪦ 1 60
+
+    # Compound symbols
+    '⌒⬡' = 'Arcygon'    
+    '⚘⭘' = 'Bloom'
+    '⚘▯' = 'Goldenflower'    
+    '⚘⊿' = 'Triflower'
+    '⊿⚘' = 'Triflower'
+    '⚘☆' = 'Starflower'
+    '△△' = 'TriTri' # TriTri
+
+    # Emoji
+    '🌹' = 'Rose'
+
 }
