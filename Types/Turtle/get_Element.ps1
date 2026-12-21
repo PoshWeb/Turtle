@@ -17,12 +17,40 @@
 .EXAMPLE
     # We can put a turtle inside of an aribtrary element
     turtle SpiderWeb element '<div />'
+.EXAMPLE
+    # If we just define text and ask for an element, we get a paragraph (`<p>`)
+    turtle text "hello world" element
+.EXAMPLE
+    # If we just define markdown and ask for an element, we get an `<article>`
+    turtle markdown "# hello world" element
 #>
+param()
 
-# If we have set an element name
-if ($this.'.Element'.ElementName) {
+# The Turtle can be rendered in many elements.
 
-    # make this little filter to recursively turn the element back into XML
+# We can render the turtle in an arbitrary 
+
+filter asXmlOrText {
+    $asXml = $_ -as [xml]
+    if ($asXml) { $asXml } else { $_ }
+}
+
+filter addAttributes {
+    if (-not $this.Attribute.Count) { return }
+    ' ' + (@(foreach ($attr in $this.Attribute.GetEnumerator()) {
+        if ($attr.Key -match '/') { continue }
+        "$($attr.Key)='$(
+            [Web.HttpUtility]::HtmlAttributeEncode($attr.Value)
+        )'"
+    }) -join ' ')
+}
+
+$turtleStyle = $this.Style
+
+# If we have set an element
+if ($this.'#Element') {
+
+    # make this little filter to recursively turn the element back into markup
     filter toElement {
         $in = $_
         # If the input was a dictionary with an element name
@@ -44,9 +72,47 @@ if ($this.'.Element'.ElementName) {
                 }
             )>$(
                 # Now include any child elements.
-                # First, if we have drawn anything in our turtle, include that
-                if ($this.Steps -or $this.Text -or $this.Turtles.Count) {
-                    $this.SVG.OuterXml
+
+                # If this defines any steps or text
+                if ($this.Steps -or $this.Text) {
+                    $this.SVG.OuterXml # we will need SVG
+                }                
+                elseif ($this.Markdown) {
+                    $this.Markdown -join [Environment]::NewLine |
+                        ConvertFrom-Markdown |
+                            Select-Object -ExpandProperty Html
+                }
+                elseif (
+                    # Otherwise, if the Turtle has turtles
+                    $this.Turtles.Count
+                ) {
+                    # Go to each turtle
+                    foreach ($child in $this.Turtles.Values) {
+
+                        # Get it's element
+                        $childElement = $child.Element
+
+                        # That element could be XML or an XML Fragment
+                        if ($childElement.OuterXml) {
+                            # if so, that's our child element
+                            $childElement.OuterXml
+                        } elseif ($childElement.Markdown) {
+                            "<article>$(
+                                $childElement.Markdown -join [Environment]::Newline |
+                                    ConvertFrom-Markdown
+                            )</article>"
+                        } elseif ($childElement) {
+                            # It could also be another series of elements
+                            # Stringify them
+                            "$childElement"
+                        }
+                        else {
+                            # Otherwise, presume the child did not expose an element
+                            # (aka, it wasn't a Turtle)
+                            # and output the child as a string.
+                            "$child"
+                        }                        
+                    }
                 }
                 @(foreach ($childCollection in 'child','ChildNodes','Children','Content') {
                     if (-not $in.$childCollection) {
@@ -62,7 +128,11 @@ if ($this.'.Element'.ElementName) {
                         } elseif ($child -is [Collections.IDictionary] -and $child.ElementName) {
                             # and dictionaries with an element name will recurisvely call ourselves.
                             $child | & $MyInvocation.MyCommand.ScriptBlock
-                        } else {
+                        } 
+                        elseif ($child -is [Xml.XmlText]) {
+                            [Security.SecurityElement]::Escape($child.InnerText)
+                        }
+                        else {
                             # Any other input will be stringified
                             "$child"
                         }
@@ -71,22 +141,41 @@ if ($this.'.Element'.ElementName) {
                 }) -join ([Environment]::NewLine)
             )</$($in.ElementName)>"
         }
-        if ($_ -is [string]) {
-            $_
+        elseif ($in -is [string]) {
+            $in
+        }
+        elseif ($in -is [object[]]) {
+            foreach ($inin in $in) {
+                "$inin"
+            }
         }
     }
 
-    $elementMarkup = $this.'.Element' | toElement
-    $elementXml = $elementMarkup -as [xml]
-    if ($elementXml) {
-        $elementXml
-    } else {
-        $elementMarkup
-    }
-    return
+    $elementMarkup = $this.'#Element' | toElement
+
+    return $elementMarkup | asXmlOrText
+}
+elseif ($this.Markdown) {
+    $article = "<article$(addAttributes)>$(
+        $this.Markdown -join [Environment]::NewLine |
+            ConvertFrom-Markdown |
+                Select-Object -ExpandProperty Html
+    )</article>"
+    return $article | asXmlOrText
+}
+elseif ($this.Text -and -not $this.Steps) {
+    $paragraph = "<p$(addAttributes)>$([Security.SecurityElement]::Escape($this.Text))</p>"
+    return $paragraph | asXmlOrText
+}
+elseif ($turtleStyle -and -not $this.Steps) {
+    # Fun factoid:
+    # Most of CSS will work in XML, but not all.
+    # Any syntax references (i.e. `<color>`) do not work if XML encoded.
+    # Therefore, we should return this element as string
+    return "<style>$($turtleStyle.style)</style>"
 }
 else {
-    return $this.SVG    
+    return $this.SVG
 }
 
 return

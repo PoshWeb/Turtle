@@ -16,6 +16,106 @@
         </Members>
       </MemberSet>
       <AliasProperty>
+        <Name>@Keyframes</Name>
+        <ReferencedMemberName>Keyframe</ReferencedMemberName>
+      </AliasProperty>
+      <AliasProperty>
+        <Name>∠</Name>
+        <ReferencedMemberName>Rotate</ReferencedMemberName>
+      </AliasProperty>
+      <AliasProperty>
+        <Name>⊿</Name>
+        <ReferencedMemberName>RightTriangle</ReferencedMemberName>
+      </AliasProperty>
+      <AliasProperty>
+        <Name>⊿⚘</Name>
+        <ReferencedMemberName>Triflower</ReferencedMemberName>
+      </AliasProperty>
+      <AliasProperty>
+        <Name>⌒</Name>
+        <ReferencedMemberName>Arc</ReferencedMemberName>
+      </AliasProperty>
+      <AliasProperty>
+        <Name>⌒⬡</Name>
+        <ReferencedMemberName>Arcygon</ReferencedMemberName>
+      </AliasProperty>
+      <AliasProperty>
+        <Name>□</Name>
+        <ReferencedMemberName>Square</ReferencedMemberName>
+      </AliasProperty>
+      <AliasProperty>
+        <Name>▯</Name>
+        <ReferencedMemberName>Rectangle</ReferencedMemberName>
+      </AliasProperty>
+      <AliasProperty>
+        <Name>△</Name>
+        <ReferencedMemberName>Tri</ReferencedMemberName>
+      </AliasProperty>
+      <AliasProperty>
+        <Name>△△</Name>
+        <ReferencedMemberName>TriTri</ReferencedMemberName>
+      </AliasProperty>
+      <AliasProperty>
+        <Name>☆</Name>
+        <ReferencedMemberName>Star</ReferencedMemberName>
+      </AliasProperty>
+      <AliasProperty>
+        <Name>⚘</Name>
+        <ReferencedMemberName>Flower</ReferencedMemberName>
+      </AliasProperty>
+      <AliasProperty>
+        <Name>⚘⊿</Name>
+        <ReferencedMemberName>Triflower</ReferencedMemberName>
+      </AliasProperty>
+      <AliasProperty>
+        <Name>⚘▯</Name>
+        <ReferencedMemberName>Goldenflower</ReferencedMemberName>
+      </AliasProperty>
+      <AliasProperty>
+        <Name>⚘☆</Name>
+        <ReferencedMemberName>Starflower</ReferencedMemberName>
+      </AliasProperty>
+      <AliasProperty>
+        <Name>⚘⭘</Name>
+        <ReferencedMemberName>Bloom</ReferencedMemberName>
+      </AliasProperty>
+      <AliasProperty>
+        <Name>⟁</Name>
+        <ReferencedMemberName>SierpinskiTriangle</ReferencedMemberName>
+      </AliasProperty>
+      <AliasProperty>
+        <Name>⦣</Name>
+        <ReferencedMemberName>Left</ReferencedMemberName>
+      </AliasProperty>
+      <AliasProperty>
+        <Name>⪦</Name>
+        <ReferencedMemberName>CircleArc</ReferencedMemberName>
+      </AliasProperty>
+      <AliasProperty>
+        <Name>⬡</Name>
+        <ReferencedMemberName>Polygon</ReferencedMemberName>
+      </AliasProperty>
+      <AliasProperty>
+        <Name>⭘</Name>
+        <ReferencedMemberName>Circle</ReferencedMemberName>
+      </AliasProperty>
+      <AliasProperty>
+        <Name>⭠</Name>
+        <ReferencedMemberName>Backward</ReferencedMemberName>
+      </AliasProperty>
+      <AliasProperty>
+        <Name>⭢</Name>
+        <ReferencedMemberName>Forward</ReferencedMemberName>
+      </AliasProperty>
+      <AliasProperty>
+        <Name>🌹</Name>
+        <ReferencedMemberName>Rose</ReferencedMemberName>
+      </AliasProperty>
+      <AliasProperty>
+        <Name>🕸</Name>
+        <ReferencedMemberName>Spiderweb</ReferencedMemberName>
+      </AliasProperty>
+      <AliasProperty>
         <Name>a</Name>
         <ReferencedMemberName>Arc</ReferencedMemberName>
       </AliasProperty>
@@ -42,6 +142,10 @@
       <AliasProperty>
         <Name>Arm</Name>
         <ReferencedMemberName>Leg</ReferencedMemberName>
+      </AliasProperty>
+      <AliasProperty>
+        <Name>Attributes</Name>
+        <ReferencedMemberName>Attribute</ReferencedMemberName>
       </AliasProperty>
       <AliasProperty>
         <Name>Back</Name>
@@ -148,6 +252,10 @@
         <ReferencedMemberName>Teleport</ReferencedMemberName>
       </AliasProperty>
       <AliasProperty>
+        <Name>PathAttributes</Name>
+        <ReferencedMemberName>PathAttribute</ReferencedMemberName>
+      </AliasProperty>
+      <AliasProperty>
         <Name>pd</Name>
         <ReferencedMemberName>PenDown</ReferencedMemberName>
       </AliasProperty>
@@ -232,8 +340,24 @@
         <ReferencedMemberName>Style</ReferencedMemberName>
       </AliasProperty>
       <AliasProperty>
+        <Name>SVGAttributes</Name>
+        <ReferencedMemberName>SVGAttribute</ReferencedMemberName>
+      </AliasProperty>
+      <AliasProperty>
+        <Name>t</Name>
+        <ReferencedMemberName>StepCurve</ReferencedMemberName>
+      </AliasProperty>
+      <AliasProperty>
         <Name>Terdragon</Name>
         <ReferencedMemberName>TerdragonCurve</ReferencedMemberName>
+      </AliasProperty>
+      <AliasProperty>
+        <Name>TextAttributes</Name>
+        <ReferencedMemberName>TextAttribute</ReferencedMemberName>
+      </AliasProperty>
+      <AliasProperty>
+        <Name>triagon</Name>
+        <ReferencedMemberName>triti</ReferencedMemberName>
       </AliasProperty>
       <AliasProperty>
         <Name>up</Name>
@@ -800,6 +924,76 @@ return $this.Rotate(-90).LSystem('0',  [Ordered]@{
 })
 
 
+                    </Script>
+      </ScriptMethod>
+      <ScriptMethod>
+        <Name>Bloom</Name>
+        <Script>
+                        &lt;#
+.SYNOPSIS
+    Draws a Bloom
+.DESCRIPTION
+    Draws a Bloom of overlapping circles.
+.NOTES
+    Inspired by Bloom in NeedleScript
+.LINK
+    https://www.needlescript.com/
+.EXAMPLE
+    turtle bloom
+.EXAMPLE
+    turtle bloom 42 4 0
+.EXAMPLE
+    turtle bloom 42 4 4
+.EXAMPLE
+    turtle bloom 42 4 0 morph @(
+        turtle bloom 42 4 0
+        turtle bloom 42 4 4
+        turtle bloom 42 4 0
+    )
+.EXAMPLE
+    turtle bloom 42 4 0 morph @(
+        turtle bloom 42 4 21
+        turtle bloom 42 4 0
+        turtle bloom 42 4 21
+    )
+#&gt;
+param(
+# The radius of each circle.
+[double]
+$Radius = $(Get-Random -Minimum 23 -Maximum 42),
+
+# The number of petals in the bloom.
+[int]
+$Petals = $(Get-Random -Minimum 4 -Maximum 24),
+
+# The spread between circles.
+[double]
+$Spread = $(Get-Random -Minimum 2.3 -Maximum 4.2),
+
+# If provided, will jump by this amount after each petal.
+[double]
+$Jump = 0.0,
+
+# The extent of a circle to draw.
+# Using a partial extent may result in incomplete shapes.
+[double]
+$Extent = 1.0
+)
+
+if (-not $this) {$this = turtle}
+
+if ($petals -eq 0) { $petals = 1 }
+
+$turtle = $this
+foreach ($n in 1..([Math]::Abs($Petals))) {
+    $turtle = $turtle.
+        Circle($Radius, $Extent).
+        Rotate(360/$Petals).
+        Forward($Spread).
+        Jump($jump)
+}
+
+return $turtle
                     </Script>
       </ScriptMethod>
       <ScriptMethod>
@@ -1744,6 +1938,391 @@ return $this.Rotate(-90).LSystem('-X',  [Ordered]@{
                     </Script>
       </ScriptMethod>
       <ScriptMethod>
+        <Name>Go</Name>
+        <Script>
+                        &lt;#
+.SYNOPSIS
+    Moves the turtle 
+.DESCRIPTION
+    Moves the turtle with any number of instrucitons.
+.EXAMPLE
+    $turtle = turtle 
+    $turtle.Go("square", 42)
+#&gt;
+param()
+$currentTurtle = if ($this) { $this } else { turtle }
+# Unroll our arguments so we handle lists of lists
+$ArgumentList = @($args | . {process { $_ }})
+
+if (-not $ArgumentList) { return $currentTurtle }
+
+$turtleType = $(Get-TypeData -TypeName Turtle)
+
+$memberNames = @(
+    $turtleType.Members.Keys
+)
+
+if ($VerbosePreference -notin 'ignore','silentlyContinue') {
+    Write-Verbose "Turtle Go`n`t$(
+        @(foreach ($arg in $ArgumentList) {
+            $arg
+        }) -join "`n`t"
+    )"
+}
+
+$helpfulKeywords = @(
+    '?'
+    '--help'
+    'help'
+    '/help'
+    '/?'
+)
+
+filter getScriptHelp {
+    $scriptBlock = $_
+    $Name = $args -join ''
+    $ExecutionContext.SessionState.PSVariable.Set("function:$Name",$scriptBlock)            
+    if ($switches -is [Collections.IDictionary]) {
+        if ($switches.Syntax) {
+            Get-Command $Name -Syntax
+        } else {
+            Get-Help $Name @switches
+        }                
+    } else {
+        Get-Help $Name
+    }
+    $ExecutionContext.SessionState.PSVariable.Remove("function:$Name")
+}
+
+
+# First we want to split each argument into words.
+# This way, it is roughly the same if you say:
+# * `turtle 'forward 10'`
+# * `turtle forward 10`
+# * `turtle 'forward', 10`
+$wordsAndArguments = @(foreach ($arg in $ArgumentList) {
+    # If the argument is a string, and it starts with whitespace            
+    if ($arg -is [string]) {
+        #if ($arg -match '^[\r\n\s]+') {
+            # $arg -split '\s{1,}'
+        # } else {
+            $arg
+        #}
+    } else {
+        # otherwise, leave the argument alone.
+        $arg
+    }
+})
+
+# If any brackets are used, we want to balance them all now, and error if they appear unbalanced.        
+# Since we want to know the exact index, we walk thru matches
+$depth = 0
+# and keep track of when it became unbalanced.
+$unbalancedAt = $null
+foreach ($match in [Regex]::Matches(
+        (@(
+            foreach ($arg in $wordsAndArguments) {
+                if ($arg -is [string]) {
+                    $arg
+                }
+            }
+        ) -join ' '), '[\[\]]'
+    )
+) {
+    # To do this, we increment or decrement depth for brackets `[]`
+    if ($match.Value -eq '[') { $depth++ }
+    if ($match.Value -eq ']') { $depth-- }
+    # and, if the depth is ever negative, we are unbalanced.
+    if ($depth -lt 0) {
+        $unbalancedAt = $match; break
+    }
+}
+
+# If the depth is still positive when we are done,
+# we are also unbalanced
+if ($depth -gt 0) {
+    # and we can consider our last bracket the point that needs to be balanced
+    $unbalancedAt = $match
+}
+
+# If we are unbalanced,
+if ($unbalancedAt) {
+    # write an error
+    Write-Error -Message "Unbalanced at index $($match.Index)
+$(
+# (try to make it a nice error by pointing out the match)    
+$str = $match.Result('$_')
+if ($match.Index -ge 1) {
+$str.Substring(0, $match.Index - 1)
+if ($match.Index -lt ($str.Length - 1)) {
+    '--&gt;'
+}        
+}
+$match.Value
+'&lt;--'
+if ($match.Index -lt ($str.Length - 1)) {
+$str.Substring($match.Index + 1)
+}           
+) - $depth brackets off" # and by letting people know the depth difference.
+    return
+}        
+
+# Now that we have a series of balanced words, we can process them.
+# We want to keep track of the current member, 
+# and continue to the next word until we find a member name.        
+$currentMember = $null
+# We want to output the turtle by default, in case we were called with no parameters.
+$outputTurtle = $true
+
+# To do this in one pass, we will iterate through the words and arguments.
+# We use an indexed loop so we can skip past claimed arguments.
+for ($argIndex =0; $argIndex -lt $wordsAndArguments.Length; $argIndex++) {
+    $arg = $wordsAndArguments[$argIndex]
+    # If the argument is not in the member names list, we can complain about it.
+    if ($arg -is [string] -and $arg -notin $memberNames) {
+        if (
+            # (we might not want to, if it starts with a bracket)
+            -not $currentMember -and $arg -is [string] -and
+            "$arg".Trim() -and $arg -notmatch '^\['
+        ) {
+            Write-Warning "Unknown command '$arg'."                    
+        }
+        continue
+    }            
+    
+    
+    # If we have a current member, we can invoke it or get it.
+    $currentMember = $arg
+    $memberInfo = $turtleType.Members[$currentMember]
+
+    if (-not $memberInfo) {
+        $memberInfo = foreach ($typeInfo in $turtleTypes) {
+            if ($typeInfo.Members -is [Collections.IDictionary] -and $typeInfo.Members[$currentMember]) {
+                $typeInfo; break
+            }
+            if ($typeInfo::$currentMember) {
+                $typeInfo::$currentMember
+                break
+            }
+        }
+    }
+
+    # If it's an alias
+    if ($memberInfo.ReferencedMemberName) {
+        # try to resolve it.
+        $currentMember = $memberInfo.ReferencedMemberName
+        $memberInfo = $turtleType.Members[$currentMember]
+    }
+    
+    # We can also begin looking for arguments, as long as they are not bracketed.
+    $bracketDepth = 0             
+    for (
+        # Let's start at the next index.
+        $methodArgIndex = $argIndex + 1; 
+        # and continue until we reach the end of the words and arguments,
+        $methodArgIndex -lt $wordsAndArguments.Length;
+        $methodArgIndex++
+    ) {
+        # Count our brackets
+        if ($wordsAndArguments[$methodArgIndex] -is [string]) {
+            $brackets = $wordsAndArguments[$methodArgIndex] -replace '[^\[\]]'
+            foreach ($bracket in $brackets.ToCharArray()) {
+                if ("$bracket" -eq '[') { $bracketDepth++ }
+                if ("$bracket" -eq ']') { $bracketDepth-- } 
+            }
+            # If the next word is a method name, and our brackets are balanced
+            if ($wordsAndArguments[$methodArgIndex] -in $memberNames -and -not $bracketDepth) {
+                # break out of the loop.
+                break
+            }
+        }
+    }
+    # Now we know how far we had to look to get to the next member name.
+
+    # And we can determine if we have any parameters.
+    # (it is important that we always force any parameters into an array)
+    $HelpWanted = $false
+    $switches = [Ordered]@{}
+
+    $argList = 
+        @(if ($methodArgIndex -ne ($argIndex + 1)) {
+            # We only want to remove one pair of brackets
+            $bracketCount = 0
+            foreach ($word in $wordsAndArguments[($argIndex + 1)..($methodArgIndex - 1)]) {
+                if ($word -in $helpfulKeywords) {
+                    $HelpWanted = $true
+                    continue
+                }
+                if ($HelpWanted -and 
+                    $word -is [string] -and 
+                    $word -in 'example', 'examples', 'parameter','parameters','online'
+                ) {
+                    if ($word -in 'example','examples') {
+                        $switches['Examples'] = $true
+                    }
+                    if ($word -in 'parameter','parameters') {
+                        $switches['Parameter'] = '*'
+                    }
+                    if ($word -eq 'online') {
+                        $switches['Online'] = $true
+                    }
+                    continue
+                }
+                if ($word -is [string] -and $word -match '^[-/]+?[\D-[\.]]') {
+                    $switchInfo = $word -replace '^[-/]+'
+                    $switchName, $switchValue = $switchInfo -split ':', 2
+                    if ($null -eq ($switchName -as [double])) {
+                        $switches[$switchName] =
+                            if ($switchValue) {
+                                $switchValue
+                            } else {
+                                $true
+                            }
+                        continue
+                    }                            
+                }
+                
+                # If the word started with a bracket, and it's our first bracket
+                if ($word -is [string] -and $word.StartsWith('[') -and -not $bracketCount) {
+                    $word = $word -replace '^\[' # remove it
+                    $bracketCount++ # and increment our bracket counter.
+                    if (-not $word) {
+                        continue
+                    }
+                }
+                # If the word ended with a bracket, and we have only one bracket
+                if ($word -is [string] -and $word.EndsWith(']') -and $bracketCount -eq 1) {
+                    # remove the closing bracket
+                    $word = $word -replace '\]$'
+                    # and increment our removal counter
+                    $bracketCount++
+                    if (-not $word) {
+                        continue
+                    }
+                }
+                $word # output the word into the array.
+            }
+            $argIndex = $methodArgIndex - 1
+        })
+                                        
+    # Now we want to get the output from the step.
+    $stepOutput =
+        if (
+            # If the member is a method, let's invoke it.
+            $memberInfo -is [Management.Automation.Runspaces.ScriptMethodData] -or 
+            $memberInfo -is [Management.Automation.PSMethod]
+        ) {                    
+            # If we have arguments,
+            if ($argList) {
+                # and a script method
+                if ($memberInfo -is [Management.Automation.Runspaces.ScriptMethodData]) {
+                    # Check to see if we want help.
+                    if ($HelpWanted) {
+                        # If we do, get some help.
+                        $memberInfo.Script | getScriptHelp $memberInfo.Name
+                    } else {
+                        # Otherwise, set `$this` to the current turtle
+                        $this = $currentTurtle
+                        # and call the script, splatting positional parameters
+                        # (this allows more complex binding, like ValueFromRemainingArguments).
+                        . $currentTurtle.$currentMember.Script @argList
+                    }                            
+                } 
+                elseif ($currentTurtle.$currentMember.Invoke) {
+                    $currentTurtle.$currentMember.Invoke($argList)
+                } elseif ($memberInfo.Invoke) {
+                    $memberInfo.Invoke($argList)
+                } elseif ($memberInfo -is [ValueType]) {
+                    $memberInfo
+                }
+            }
+            # If we don't have any arguments, but are still dealing with a method
+            else {
+                # If we want help,
+                if ($HelpWanted -and $memberInfo.Script) {
+                    # get some help.
+                    $memberInfo.Script | getScriptHelp $memberInfo.Name                            
+                } else {
+                    # otherwise, invoke the method with no parameters.
+                    $currentTurtle.$currentMember.Invoke()
+                }
+            }                    
+        } else {
+            # If the member is a property, we can get it or set it.
+
+            # If we have any arguments,
+            if ($argList.Length) {
+                # and we want help
+                if ($HelpWanted -and $memberInfo.SetScriptBlock) {                            
+                    # get help about the set.
+                    $memberInfo.SetScriptBlock | getScriptHelp $memberInfo.Name                            
+                } else {
+                    # Otherwise, check to see if the arguments are strongly typed.
+                    if ($memberInfo -is [Management.Automation.Runspaces.ScriptPropertyData]) {
+                        $desiredType = $memberInfo.SetScriptBlock.Ast.ParamBlock.Parameters.StaticType
+                        if ($desiredType -is [Type] -and
+                            $argList.Length -eq 1 -and
+                            $null -ne ($argList[0] -as $desiredType)) {
+                            $argList = $argList[0] -as $desiredType
+                        }                            
+                    }
+                    
+                    # And try to set the property.
+                    try {
+                        $currentTurtle.$currentMember = $argList
+                    } catch {
+                        # If that fails,
+                        $ex  = $_                        
+                        # If we are running with a cmdlet,
+                        if ($PSCmdlet) {                            
+                            # use .WriteError for a cleaner error.                            
+                            $PSCmdlet.WriteError($ex)
+                        } else {
+                            # otherwise, use Write-Error.
+                            Write-Error -ErrorRecord $ex
+                        }                        
+                    }
+                }
+                
+            } else {
+                # otherwise, lets get the property
+                # If we are getting a script and we want help
+                if ($memberInfo.GetScriptBlock -and $HelpWanted) {
+                    # momentarily turn that script into a function
+                    $memberInfo.GetScriptBlock | getScriptHelp $memberInfo.Name                            
+                }
+                elseif ($null -ne $currentTurtle.$currentMember) {
+                    $currentTurtle.$currentMember
+                } elseif ($memberInfo -is [ValueType]) {
+                    $memberInfo
+                }                        
+            }
+        }
+
+    # If the output is not a turtle object, we can output it.
+    # NOTE: This may lead to multiple types of output in the pipeline.
+    # Luckily, this should be one of the few cases where this does not annoy too much.
+    # Properties being returned will largely be strings or numbers, and these will always output directly.
+    if ($null -ne $stepOutput -and -not ($stepOutput.pstypenames -eq 'Turtle')) {
+        # Output the step
+        $stepOutput
+        # and set the output turtle to false.
+        $outputTurtle = $false
+    } elseif ($null -ne $stepOutput) {
+        # Set the current turtle to the step output.
+        $currentTurtle = $stepOutput
+        # and output it later (presumably).
+        $outputTurtle = $true
+    }
+}
+
+# If the last members returned a turtle object, we can output it.
+if ($outputTurtle) {
+    return $currentTurtle
+}        
+                    </Script>
+      </ScriptMethod>
+      <ScriptMethod>
         <Name>GoldenFlower</Name>
         <Script>
                         &lt;#
@@ -2131,6 +2710,94 @@ return $this.LSystem('F--F--F ',  @{
                     </Script>
       </ScriptMethod>
       <ScriptMethod>
+        <Name>KrishnaAnklets</Name>
+        <Script>
+                        &lt;#
+.SYNOPSIS
+    Draws Krishan Anklets
+.DESCRIPTION
+    Draws Krishan Anklets in Turtle Graphics, using an L-System
+.LINK
+    https://paulbourke.net/fractals/lsys/
+.EXAMPLE
+    turtle KrishnaAnklets 42 3
+.EXAMPLE
+    turtle KrishnaAnklets 42 4
+.EXAMPLE
+    turtle KrishnaAnklets 42 5
+.EXAMPLE
+    turtle KrishnaAnklets 42 4 morph
+.EXAMPLE
+    turtle KrishnaAnklets 42 4 morph @(
+        turtle KrishnaAnklets 42 4
+        turtle KrishnaAnklets 42 4 135
+        turtle KrishnaAnklets 42 4 
+    )
+.EXAMPLE
+    turtle KrishnaAnklets 42 4 morph @(
+        turtle KrishnaAnklets 42 4
+        turtle KrishnaAnklets 42 4 -45
+        turtle KrishnaAnklets 42 4 
+    )
+.EXAMPLE
+    turtle turtles @(
+        turtle KrishnaAnklets 42 4 morph @(
+            turtle KrishnaAnklets 42 4
+            turtle KrishnaAnklets 42 4 -45
+            turtle KrishnaAnklets 42 4 
+        )
+        turtle KrishnaAnklets 42 4 morph @(
+            turtle KrishnaAnklets 42 4
+            turtle KrishnaAnklets 42 4 135
+            turtle KrishnaAnklets 42 4 
+        )
+    )
+.EXAMPLE
+    turtle KrishnaAnklets 42 4 morph @(
+        turtle curvature 1 curvetype [s] KrishnaAnklets 42 4
+        turtle curvature -1 curvetype [s] KrishnaAnklets 42 4
+        turtle curvature 1 curvetype [s] KrishnaAnklets 42 4 
+    )
+.EXAMPLE
+    turtle KrishnaAnklets 42 4 morph @(
+        turtle curvature 1 curvetype [q] KrishnaAnklets 42 4
+        turtle curvature -1 curvetype [q] KrishnaAnklets 42 4
+        turtle curvature 1 curvetype [q] KrishnaAnklets 42 4 
+    )
+.EXAMPLE
+    turtle KrishnaAnklets 42 4 morph @(
+        turtle curvature 1 curvetype [c] KrishnaAnklets 42 4
+        turtle curvature -1 curvetype [c] KrishnaAnklets 42 4
+        turtle curvature 1 curvetype [c] KrishnaAnklets 42 4 
+    )
+.EXAMPLE
+    turtle KrishnaAnklets 42 4 morph @(
+        turtle curvature 1 curvetype [q] KrishnaAnklets 42 4
+        turtle curvature -1 curvetype [q] KrishnaAnklets 42 4
+        turtle curvature 1 curvetype [q] KrishnaAnklets 42 4 
+    ) fill random random stroke random random
+#&gt;
+param(
+# The size of each step
+[double]$Size = (Get-Random -Min 42 -Max 84),
+# The number of expansions
+[int]$Order = $(Get-Random -Min 3 -Max 5),
+# The angle per turn
+[double]$Angle = 45
+)
+
+$turtle = $this 
+if (-not $turtle) { $turtle = turtle }
+return $turtle.LSystem('-X--X',  [Ordered]@{
+    X = 'XFX--XFX'
+}, $Order, [Ordered]@{    
+    '-'     = { $turtle.Rotate($Angle * -1) }
+    '[F]'  = { $turtle.Forward($Size) }
+})
+
+                    </Script>
+      </ScriptMethod>
+      <ScriptMethod>
         <Name>Left</Name>
         <Script>
                         &lt;#
@@ -2358,7 +3025,7 @@ $Axiom,
 $Rule = [Ordered]@{},
 
 # The order of magnitude (or number of iterations)
-[Alias('Iterations', 'IterationCount', 'N', 'Steps', 'N','StepCount')]
+[Alias('Iterations', 'IterationCount', 'N', 'Steps', 'StepCount')]
 [int]
 $Order = 2,
 
@@ -3155,6 +3822,230 @@ return $this
                     </Script>
       </ScriptMethod>
       <ScriptMethod>
+        <Name>PolarEquation</Name>
+        <Script>
+                        
+&lt;#
+.SYNOPSIS    
+    Draws a polar equation.    
+.DESCRIPTION
+    Instructs our turtle to draw a polar equation.
+    
+    The first output of the equation should always be the current position, and the heading should moved throughout the drawing.
+
+    This way, if our turtle stops drawing, it will be at the right position and heading to continue drawing from here.    
+.EXAMPLE    
+    turtle PolarEquation 100 { $Radius } |
+        Save-Turtle ./PolarCircle.svg
+.EXAMPLE    
+    turtle PolarEquation 100 {
+        $Radius * [Math]::Cos($Frequency * $Step * $Radian)
+    } @{Frequency=2.0} |
+        Save-Turtle .\PolarRose.svg
+.EXAMPLE
+    turtle rotate 45 forward 100 PolarEquation 100 {
+        $Radius * [Math]::Cos($Frequency * $Angle * [Math]::PI/180)
+    } @{Frequency=2.0} forward 100 |
+        Save-Turtle .\PolarRoseAndSpokes.svg
+.EXAMPLE    
+    # Cartoid    
+    turtle PolarEquation 100 {    
+        $Radius * [Math]::sin(    
+            ($Angle * $Radian) / 2    
+        )                                    
+    } @{} 90
+.EXAMPLE
+    turtle rotate 90 PolarEquation 100 {    
+        $Radius * [Math]::sin(    
+            ($Angle * $Radian) / 2    
+        )                                    
+    } @{} 90 morph @(
+        turtle rotate 90 PolarEquation 100 {    
+            $Radius * [Math]::sin(    
+                ($Angle * $Radian) / 2    
+            )                                    
+        } @{} 90
+        turtle rotate 90 PolarEquation -100 {    
+            $Radius * [Math]::sin(    
+                ($Angle * $Radian) / 2    
+            )                                    
+        } @{} 90
+        turtle rotate 90 PolarEquation 100 {    
+            $Radius * [Math]::sin(    
+                ($Angle * $Radian) / 2    
+            )                                    
+        } @{} 90
+    ) show
+.EXAMPLE    
+    # Lemniscate    
+    turtle PolarEquation 100 {
+        $Radius/2 * [Math]::Pow(    
+            [Math]::Cos($StepRadian), 4      
+        )                                    
+    }
+.EXAMPLE
+    turtle PolarEquation 100 { $Radius } morph @(
+        turtle PolarEquation 100 { $Radius } @{} 90
+        turtle PolarEquation 100 { $Radius * [Math]::Cos($Frequency * $Step * $Radian) } @{Frequency=2.0} 90     
+        turtle PolarEquation 100 { $Radius * [Math]::Cos($Frequency * $Step * $Radian) } @{Frequency=4.0} 90
+        turtle PolarEquation 100 { $Radius * [Math]::Cos($Frequency * $Step * $Radian) } @{Frequency=6.0} 90
+        turtle PolarEquation 100 { $Radius } @{} 90
+    )
+.EXAMPLE
+    turtle PolarEquation 100 { $Radius } morph @(
+        turtle PolarEquation 100 { $Radius } @{} 90
+        turtle PolarEquation 100 { $Radius * [Math]::Cos($Frequency * $Step * $Radian) } @{Frequency=3.0} 90     
+        turtle PolarEquation 100 { $Radius * [Math]::Cos($Frequency * $Step * $Radian) } @{Frequency=4.0} 90
+        turtle PolarEquation -100 { $Radius * [Math]::Cos($Frequency * $Step * $Radian) } @{Frequency=5.0} 90
+        turtle PolarEquation 100 { $Radius * [Math]::Cos($Frequency * $Step * $Radian) } @{Frequency=4.0} 90
+        turtle PolarEquation -100 { $Radius * [Math]::Cos($Frequency * $Step * $Radian) } @{Frequency=3.0} 90
+        turtle PolarEquation 100 { $Radius } @{} 90
+    )
+#&gt;    
+param(
+# The radius of the polar path    
+[Parameter(ValueFromPipelineByPropertyName)]
+[Alias('R')]
+[double]
+$Radius = $(Get-Random -Min 23 -Max 42),
+
+# The equation to draw the polar path, as a _limited_ PowerShell script.
+# For simplicity, translatability, and security, only Math expressions are allowed.
+# No loops are allowed, no commands are allowed, no assignments are allowed.
+[ValidateScript({
+    [ScriptBlock]$scriptBlock = [ScriptBlock]::Create($_)
+    if ($scriptBlock -isnot [ScriptBlock]) { return $false }
+    $astConditions = {
+        param($ast)
+
+        # No commands allowed
+        if ($ast -is [Management.Automation.Language.CommandAst]) {
+            throw "No Commands Allowed!"
+        }
+
+        # Only Math allowed
+        if ($ast -is [Management.Automation.Language.TypeExpressionAst] -and $(
+            $reflectionType = $ast.TypeName.GetReflectionType()
+            $reflectionType -ne [Math]
+        )) {
+            throw "$($reflectionType) not allowed.  Only [Math] Allowed."
+        }
+        # No assignments allowed
+        if ($ast -is [Management.Automation.Language.AssignmentStatementAst]) {
+            throw "No Assignments Allowed!"
+        }
+        # Only static members allowed
+        if ($ast -is [Management.Automation.Language.InvokeMemberExpressionAst] -and 
+            -not $ast.Static) {
+            throw "Only static members allowed"
+        }
+        # No string expansion
+        if ($ast -is [Management.Automation.Language.ExpandableStringExpressionAst]) {
+            throw "No Expandable Strings Allowed!"
+        }
+        # No loop statements
+        if ($ast -is [Management.Automation.Language.LoopStatementAst]) {
+            throw "No Loops Allowed!"
+        }
+        return $true
+    }
+    $scriptBlockAst = $scriptBlock.Ast
+    foreach ($astCondition in $astConditions) {
+        $foundResults = $scriptBlockAst.FindAll($astCondition, $true)
+        if (-not $foundResults) { return $false }
+    }
+    return $true
+})]
+[Alias('Formula')]
+[string]
+$Equation = { $Radius },
+
+# Any polar equation variables
+[Collections.IDictionary]
+$Variable = [Ordered]@{},
+
+# The number of steps to draw.  By default, 180
+[int]$StepCount = 180,
+
+# The extent of the polar equation
+# This is the percentage of the equation to render.
+[double]$Extent = 1
+)
+
+
+$turtle = if ($this) { $this } else { turtle }
+
+# Declare this relatively simple function to calculate a polar coordinate.
+function polarCoordinate {
+    param($radius, $angle)
+    $radius * [math]::round([math]::cos($angle * [Math]::PI / 180),10)
+    $radius * [math]::round([math]::sin($angle * [Math]::PI / 180),10)
+}
+
+foreach ($variableName in $variable.Keys) {
+    if ($variable -match ':') {
+        Write-Error "Will not access providers"
+        return
+    }
+    if (-not (
+        $variable[$variableName] -is [double] -or
+        $variable[$variableName] -is [float] -or
+        $variable[$variableName] -is [int]
+    )) { 
+        Write-Warning "$variableName must be a number"
+        continue
+    }
+    $ExecutionContext.SessionState.PSVariable.Set($variableName, $variable[$variableName])
+}
+
+$centerX = $turtle.Position.X
+$centerY = $turtle.Position.Y
+
+$radian = [Math]::PI / 180
+
+Write-Verbose "Drawing Polar Equation $equation of radius $radius"
+$localEquation = [ScriptBlock]::Create("$Equation")
+
+$FirstStep = $true
+$translateX = 0
+$translateY = 0
+
+$originalHeading = @($turtle.Heading)[0]
+
+$extentAngle = 360 * $Extent 
+
+$angleStep = $extentAngle/$StepCount
+
+for ($angle = $originalHeading; [Math]::Abs($angle - $originalHeading) -le [Math]::Abs($extentAngle); $angle += $angleStep) {
+    $step = $angle
+    $StepRadian = $angle * [Math]::PI / 180
+    # Calculate the radius of the formula at this moment
+    $momentRadius = . $localEquation
+
+    # Calculate the point of the formula
+    $momentX, $momentY = polarCoordinate $momentRadius $angle
+           
+    $relativeX = ($momentX * -1) - $centerX
+    $relativeY = ($momentY * -1) - $centerY
+
+    # If this is the first step, we will make subsequent calculations relative to this point
+    if ($firstStep) {
+        $translateX = $CenterX + $relativeX
+        $translateY = $CenterY + $relativeY
+        $firstStep = $false
+        # continue
+    }
+            
+    $turtle = $turtle.GoTo(
+        $translateX + ($momentX),
+        $translateY + ($momentY)
+    )        
+}
+
+return $turtle
+                    </Script>
+      </ScriptMethod>
+      <ScriptMethod>
         <Name>Polygon</Name>
         <Script>
                         &lt;#
@@ -3786,6 +4677,174 @@ return $this.LSystem('F+F+F+F',  [Ordered]@{
     'F'     = { $this.Forward($Size) }
 })
 
+                    </Script>
+      </ScriptMethod>
+      <ScriptMethod>
+        <Name>Rose</Name>
+        <Script>
+                        &lt;#
+.SYNOPSIS
+    Draws a Rose.
+.DESCRIPTION
+    Draws a Rose in Turtle graphics.
+.LINK
+    https://en.wikipedia.org/wiki/Rose_(mathematics)
+.EXAMPLE
+    # We can draw a rose with a radius and a frequency
+    Turtle rose 42 2
+.EXAMPLE    
+    Turtle rose 42 3
+.EXAMPLE
+    Turtle rose 42 4
+.EXAMPLE
+    Turtle rose 42 5
+.EXAMPLE
+    Turtle rose 42 6   
+.EXAMPLE
+    # We can provide a step count for higher resolution
+    Turtle rose 42 7 1 360
+.EXAMPLE
+    Turtle rose 42 8 1 360
+.EXAMPLE
+    # We can provide an extent to make multiple revolutions
+    Turtle rose 42 (1/4) 4 360
+.EXAMPLE
+    # We can experiment with different ratios between frequency and extent
+    Turtle rose 42 (6/8) 1 720
+.EXAMPLE
+    Turtle rose 42 (2/3) 3 720
+.EXAMPLE
+    Turtle rose 42 (2/3) 3 720 morph @(
+        Turtle rose 42 (1/3) 3 720
+        Turtle rose 42 (2/3) 3 720
+        Turtle rose 42 (1/3) 3 720
+    )
+.EXAMPLE
+    Turtle rose 42 (1/5) 720 5 morph @(
+        Turtle rose 42 (1/5) 5 720
+        Turtle rose 42 (2/5) 5 720
+        Turtle rose 42 (3/5) 5 720
+        Turtle rose 42 (4/5) 5 720
+        Turtle rose 42 (1/5) 5 720
+    )
+.EXAMPLE
+    Turtle rose 42 (1/6) 720 5 morph @(
+        Turtle rose 42 (1/6) 6 720 
+        Turtle rose 42 (3/6) 6 720
+        Turtle rose 42 (1/6) 6 720
+    )
+.EXAMPLE
+    # Any roses with an equal number of steps should morph
+    turtle Rose 100 2 1 180 morph @(
+        turtle Rose 100 2 1 180
+        turtle Rose 100 4 1 180
+        turtle Rose 100 2 1 180
+    )
+.EXAMPLE
+    # As we reduce the number of steps, the rose gets more pointed.
+    turtle Rose 100 2 1 90 morph @(
+        turtle Rose 100 2 1 90
+        turtle Rose 100 4 1 90
+        turtle Rose 100 2 1 90
+    )
+.EXAMPLE    
+    turtle Rose 100 2 45 morph @(
+        turtle Rose 100 2 1 45
+        turtle Rose 100 4 1 45
+        turtle Rose 100 2 1 45
+    )
+.EXAMPLE    
+    turtle Rose 100 2 24 morph @(
+        turtle Rose 100 2 1 24
+        turtle Rose 100 4 1 24
+        turtle Rose 100 2 1 24
+    )
+.EXAMPLE
+    turtle Rose 100 2 16 morph @(
+        turtle Rose 100 2 1 16
+        turtle Rose 100 4 1 16
+        turtle Rose 100 2 1 16
+    )
+.EXAMPLE
+    turtle Rose 100 2 12 morph @(
+        turtle Rose 100 2 1 12
+        turtle Rose 100 4 1 12
+        turtle Rose 100 2 1 12
+    )
+.EXAMPLE
+    turtle Rose 100 2 8 morph @(
+        turtle Rose 100 2 1 8
+        turtle Rose 100 4 1 8
+        turtle Rose 100 2 1 8
+    )
+.EXAMPLE
+    turtle Rose 100 2 4 morph @(
+        turtle Rose 100 2 1 4
+        turtle Rose 100 4 1 4
+        turtle Rose 100 2 1 4
+    )
+.EXAMPLE
+    # We can morph between multiple roses
+    # This shows a circle turning into roses with a frequency of 2 
+    turtle PolarEquation 100 { $Radius } @{} 90 morph @(
+        turtle PolarEquation 100 { $Radius } @{} 90
+        turtle Rose 100 2 1 90
+        turtle Rose 100 4 1 90
+        turtle Rose 100 6 1 90
+        turtle Rose 100 8 1 90
+        turtle Rose 100 6 1 90
+        turtle Rose 100 4 1 90
+        turtle Rose 100 2 1 90
+        turtle PolarEquation 100 { $Radius } @{} 90
+    )
+.EXAMPLE
+    turtle repeat 4 [ rotate 90 rose 4.2 2 ] 
+.EXAMPLE
+    turtle repeat 8 [ rotate 45 rose 4.2 4 ] 
+.EXAMPLE
+    turtle repeat 4 [ rotate 90 rose 4.2 2 ] morph @(
+        turtle repeat 4 [ rotate 90 rose 4.2 2 ]
+        turtle repeat 4 [ rotate 90 rose -4.2 4 ]
+        turtle repeat 4 [ rotate 90 rose 4.2 2  ]        
+    )
+.EXAMPLE
+    turtle repeat 4 [ rotate 90 rose 4.2 2 ] morph @(
+        turtle repeat 4 [ rotate 90 rose 4.2 2 ]
+        turtle repeat 4 [ rotate 90 rose 4.2 -4 ]
+        turtle repeat 4 [ rotate 90 rose 4.2 2 ]
+    )
+.EXAMPLE
+    turtle repeat 3 [ 120 rose 4.2 3 ] morph @(
+        turtle repeat 3 [ rotate 120 rose 4.2 3  ]
+        turtle repeat 3 [ rotate 120 rose -4.2 3 ]
+        turtle repeat 3 [ rotate 120 rose 4.2 3 ]
+    )
+#&gt;
+param(
+# The radius of the rose
+[double]
+$Radius = $(Get-Random -Minimum 23 -Maximum 42),
+
+# The frequency of the rose
+[double]
+$Frequency = $(Get-Random -Min 2 -Max 8),
+
+# The extent of the rose (or the number of revolutions)
+[Alias('Revolutions','RevolutionCount')]
+[double]
+$Extent = 1.0,
+
+# The number of steps to draw.  By default, 180.
+# Using a smaller number of steps will make sharper looking edges.
+[int]
+$StepCount = 180
+)
+
+$turtle = if ($this) { $this } else { turtle }
+
+return $turtle.PolarEquation($radius, {
+    $Radius * [Math]::Cos($Frequency * $Angle * ([Math]::PI / 180))
+}, @{Frequency=$Frequency}, $StepCount, $extent)
                     </Script>
       </ScriptMethod>
       <ScriptMethod>
@@ -4732,17 +5791,64 @@ param(
 # The DeltaX
 [double]$DeltaX = 0, 
 # The DeltaY
-[double]$DeltaY = 0
+[double]$DeltaY = 0,
+
+# The curvature of the step.
+# By default, not a number (no curve).
+[object]$Curvature,
+
+# The type of curve
+[ValidateSet(
+    's', 'SimpleCurve',
+    'q', 'QuadraticCurve',
+    'c', 'CubicCurve',
+    'l', 'LineCurve',
+    't', 'ToCurve'
+)]
+[string]$CurveType = $(
+    if ($this.'CurveType') {
+        $this.'CurveType'
+    } else {
+        's'
+    }
 )
+)
+
+# If no curvature was provided, check the object
+if (
+    ($null -eq $Curvature) -and 
+    ($null -ne $this.'#Curvature')
+) {
+    # and use any value we have set.
+    $Curvature = $this.'#Curvature'
+}
+
+# If we want to draw a curvy turtle
+if ($null -ne $Curvature -and (
+    $null -ne ($Curvature -as [double])
+)) {
+    $stepCurve = @(
+        $DeltaX
+        $DeltaY
+        $Curvature
+        if ($CurveType) {
+            $CurveType
+        }
+    )
+    
+    # call step curve and return
+    return $this.StepCurve.Invoke($stepCurve)
+}
+
 # If both coordinates are empty, there is no step
-if ($DeltaX -or $DeltaY) {
+# if ($DeltaX -or $DeltaY) {
     $this.Position = $DeltaX, $DeltaY
     if ($This.IsPenDown) {
         $this.Steps.Add(" l $DeltaX $DeltaY")
     } else {
         $this.Steps.Add(" m $DeltaX $DeltaY")
     }
-}
+# }
 
 return $this
 
@@ -4757,22 +5863,117 @@ return $this
 .DESCRIPTION
     Makes a relative movement with a curve.
 .EXAMPLE
-    turtle viewbox 20 teleport 10 0 stepCurve 5 5 stepCurve -5 0 stepCurve 0 -5 closepath
+    turtle viewbox 20 teleport 10 0 stepCurve 5 5 stepCurve -5 0 stepCurve 0 -5
+.EXAMPLE
+    turtle stepCurve 1 1 0.5 simpleCurve stepcurve -1 1 0.5 simpleCurve stepcurve -1 -1 0.9 simpleCurve stepcurve 1 -1 0.9 simpleCurve pathdata
+.EXAMPLE
+    turtle stepCurve 1 1 0.5 [q] stepcurve -1 1 0.5 [q] stepcurve -1 -1 0.5 [q] stepcurve 1 -1 0.5 [q] 
+.EXAMPLE
+    turtle stepCurve 1 1 0.9 [c] stepcurve -1 1 0.9 [c] stepcurve -1 -1 0.9 [c] stepcurve 1 -1 0.9 [c] 
+.EXAMPLE
+    turtle stepCurve 1 1 0.5 [s] stepcurve -1 1 0.9 [s] stepcurve -1 -1 0.9 [s] stepcurve 1 -1 0.9 [s] 
 #&gt;
 param(
 # The DeltaX
 [double]$DeltaX = $(Get-Random -Min -10.0 -Max 10.0), 
 # The DeltaY
-[double]$DeltaY = $(Get-Random -Min -10.0 -Max 10.0)
+[double]$DeltaY = $(Get-Random -Min -10.0 -Max 10.0),
+
+# The curvature.
+# If a value is provided, will curve between two points.
+# If no curvature is provided,
+# StepCurve will use the continue curve `t` instruction to curve
+[object]$Curvature,
+
+# The type of curve
+[ValidateSet(
+    's', 'SimpleCurve',
+    'q', 'QuadraticCurve',
+    'c', 'CubicCurve',
+    'l', 'LineCurve',
+    't', 'ToCurve'
+)]
+[string]$CurveType = $(
+    if ($this.'CurveType') {
+        $this.'CurveType'
+    } else {
+        's'
+    }
 )
+)
+
+# -curve*nx+x/2, -curve*ny+y/2, curve*nx+x/2, curve*ny+y/2, x, y
 
 # If both coordinates are empty, we aren't going anywhere.
 # But we _might_ want a point to exist.
 $this.Position = $DeltaX, $DeltaY
+
 if ($This.IsPenDown) {
-    $this.Steps.Add(" t $deltaX $deltaY")
+    # If no curvature was provided
+    # and the Turtle wants to be curved.
+    if ($null -eq $Curvature -and $this.'#Curvature') {
+        # use the Turtle's curvature
+        $curvature = $this.'#Curvature'
+    }            
+
+    # If we have a curvature
+    if ($null -ne $Curvature -as [double]) {
+        # Then let's do some math
+        $curve = $Curvature -as [double]
+                
+        # Reflected point
+        $nx, $ny = $DeltaY, ($DeltaX * -1)
+        # Negative curve 
+        $nc = ($curve * -1)
+
+        # We can use our CurveType to draw the curve
+
+        $curveStep = @(
+            switch -Regex ($CurveType) {
+                '^c' {
+                    # cubic `c` curves need 6 points
+                    ($nc*$nx)+$DeltaX/2
+                    ($nc*$ny)+$DeltaY/2
+                    ($curve*$nx)+$DeltaX/2
+                    ($curve*$ny)+$DeltaY/2
+                    $DeltaX
+                    $DeltaY
+                }
+                '^[sq]' {
+                    # simple and quadratic (`s` and `q`) curves need 4 points
+                    ($nc*$nx)+$DeltaX/2
+                    ($nc*$ny)+$DeltaY/2
+                    $DeltaX
+                    $DeltaY
+                }
+                
+                '^[lt]' {
+                    # lines and continued curves (`l` and `t`) need 2 steps.
+                    $DeltaX
+                    $DeltaY
+                } 
+            }
+        )
+
+        # If the switch had no matches 
+        $curveStep = if (-not $curveStep) {
+            "t $deltaX $deltaY" # default to `t`
+        } else {
+            # Otherwise,
+            @(
+                "$($CurveType.Substring(0,1).ToLower())"
+                $curveStep
+            ) -join ' '        
+
+        }
+
+        
+        $this.Steps.Add($curveStep)
+    } else {
+        $this.Steps.Add("t $DeltaX $DeltaY")
+    }
 } else {
-    $this.Steps.Add(" m $DeltaX $DeltaY")
+    $this.Steps.Add("m $DeltaX $DeltaY")
 }
 
 return $this
@@ -5100,6 +6301,272 @@ return $this.LSystem('F+F+F+F',  [Ordered]@{
                     </Script>
       </ScriptMethod>
       <ScriptMethod>
+        <Name>To</Name>
+        <Script>
+                        &lt;#
+.SYNOPSIS
+    To defines something for a Turtle to do.
+.DESCRIPTION
+    To defines a procedure any turtle can follow.
+.NOTES
+    To is a keyword that allows you to define a function in the original Logo language.
+
+    There are two ways to define new "To" operations:
+
+    * A List of Parameters and Commands
+    * A PowerShell script
+
+    Our Turtle is primarily extended by PowerShell, 
+    but we still want anyone using Turtle to be able to define a new behavior.
+.EXAMPLE
+    turtle to [hexagon] :size 10 [ repeat 6 [ forward :size rotate 60 ] ] 
+    turtle hexagon
+.EXAMPLE
+    turtle to [octogon] :size 10 [ repeat 8 [ forward :size rotate 45 ] ] 
+    turtle octogon
+.EXAMPLE
+    turtle to [menu] {
+        param() $this.Element ="&lt;menu&gt;$($args)&lt;/menu&gt;"; return $this
+    }
+    turtle menu "&lt;button&gt;1&lt;/button&gt;" "&lt;button&gt;2&lt;/button&gt;" "&lt;button&gt;3&lt;/button&gt;"
+.EXAMPLE
+    
+#&gt;
+param()
+
+# If there is no turtle, create one
+if (-not $this) { 
+    $this = turtle
+}
+
+# We need to determine the function name
+$functionName = $null
+
+# any any parameters it might have had
+$toParameters = [Ordered]@{}
+
+# To do this, collect all of our unrolled arguments,
+$toArgs = @($args | . { process { $_ }})
+
+# split off the first word,
+$firstWord, $restOfWords = $toArgs
+# and force all other words into an array.
+$restOfWords = @($restOfWords)
+
+# Debracket the first word
+$toName = $firstWord -replace '^\[' -replace '\]$'
+
+# and check for balance and script blocks
+$bracketDepth = 0
+$argsEnd = 0
+
+# Go word-by word
+for ($wordNumber = 0; $wordNumber -lt $restOfWords.Length; $wordNumber++) {
+    $word = $restOfWords[$wordNumber]
+
+    # If a word is a script block
+    if ($restOfWords[$wordNumber] -is [ScriptBlock]) {
+        # then it's a `To` defined in PowerShell.
+        
+        $simpleUpdate = @{
+            TypeName = $this.pstypenames[0]
+            Force = $true
+            ErrorAction = 'Ignore'
+            MemberName = $toName
+            Value = $restOfWords[$wordNumber]
+            MemberType = 'ScriptMethod'
+        }
+
+        # If we are using Turtle in data language mode, 
+        # we will not be able to construct a script block.
+
+        # If we _could_ define a ScriptBlock, we can just define a new action in Turtle         
+        Update-TypeData @simpleUpdate
+
+        return
+    }
+
+
+    # If the word is a string
+    if ($word -is [string]) {
+        # increment and decrement bracket depth
+        $bracketDepth += ($word -replace '[^\[]').Length
+        $bracketDepth -= ($word -replace '[^\]]').Length
+        # and if we are at 1, mark the end of the args
+        # (everything beyond this point should be a definition)
+        if ($bracketDepth -eq 1) {            
+            $argsEnd = $wordNumber - 1
+        }
+    }        
+}
+
+# If we were unbalanced,
+if ($bracketDepth -ne 0) {
+    throw "Unbalanced" # throw.
+}
+
+# Back over the arguments (this time, let's get our parameters)
+for ($argNumber =0 ; $argNumber -lt $toArgs.Length; $argNumber++) {
+    $arg = $toArgs[$argNumber]
+
+    # skip non-string arguments
+    if ($arg -isnot [string]) {
+        continue
+    }
+    # if we haven't set a function name yet
+    if (-not $functionName) {
+        # strip brackets from the first argument
+        $functionName = $arg -replace '[\[\]]'
+        continue
+    }
+    
+    # If the argument looks like a variable
+    if ($arg -match '[\:\$]') {
+        # split off a potential type and key
+        $argKey, $argType = $arg -split '[\:\$]' -ne ''
+
+        # look ahead for the next argument.
+        # (this would be the default value)
+        $nextArg = $toArgs[$argNumber + 1]
+        
+        # If the default value is a primitive
+        if ($null -ne $nextArg -and 
+            $nextArg.GetType().IsPrimitive
+        ) {
+            # make it a double.
+            $toParameters[$arg -replace '^:', '$'] = $nextArg -as [double]
+            $argNumber++
+        }
+        # Otherwise, take non-null defaults and save them 
+        elseif ($null -ne $nextArg) {
+            $toParameters[$arg -replace '^:', '$'] = $nextArg
+        }
+        # and make a null into a default parameter of zero.
+        else {
+            $toParameters[$arg -replace '^:', '$'] = 0
+        }
+        continue
+    }        
+    else {
+        break
+    }    
+}
+
+if (-not $functionName) {
+    throw "no function name"
+    return
+}
+
+
+# Any remaining arguments are our definition
+$toDefinition = @($toArgs[$argNumber..($toArgs.Length - 1)])
+
+# We just need to strip the first and last bracket (if present)
+if ($toDefinition[0] -match '^\[') {
+    $toDefinition = @(
+        $toDefinition[0] -replace '^\['
+        $toDefinition[1..$($toDefinition.Length)]
+    ) -ne ''
+}
+
+if ($toDefinition[-1] -match '\]$') {
+    $toDefinition = @(
+        $toDefinition[0..$($toDefinition.Length - 2)]
+        $toDefinition[-1] -replace '\]'        
+    )
+}
+
+
+# Next up we want to create a script method to implement our `To`
+# We want help to work, so we escape a number of pieces of information.
+$psTypeName = $this.pstypenames[0] -replace "'","''"
+$escapedMethodName = "'$($functionName -replace "'","''")'"
+$escapedMethodComment = "$($functionName -replace '#&gt;', '# &gt;')"
+$escapedParameters = foreach ($key in $toParameters.Keys) {
+    "$($key -replace '\$',':' -replace '#&gt;', '# &gt;') $(
+        $toParameters[$key]
+    )"
+}
+
+# The scriptblock starts with some inline help
+# and then hard-codes two pieces of information:
+# * The `$methodName`
+# * The `$psTypeName`
+$scriptBlock = "
+&lt;#
+.SYNOPSIS
+    To $escapedMethodComment
+.DESCRIPTION
+    turtle to $escapedMethodComment $escapedParameters $($toDefinition -replace '#&gt;', '# &gt;')
+.EXAMPLE
+    turtle $escapedMethodName
+#&gt;
+`$methodName = $escapedMethodName
+`$psTypeName = '$psTypeName'
+" + {
+    # Every "To" actually does the same thing
+    # It looks up a list of parameters in .ToDo
+    $ToDo = $this.ToDo.$methodName
+    $toParameters = $ToDo.Parameters
+    # and tries to map any parameters
+    $mappedParameters = [Ordered]@{} + $toParameters
+    
+    $argList = @($args)
+    
+    # For the moment, only positional parameters are supported.
+    $unboundArgs = @(for ($argNumber = 0 ; $argNumber -lt $argList.Length; $argNumber++ ) {
+        # So we simply look for the name of each parameter.
+        $toParameterName = @($toParameters.Keys)[$argNumber] -replace '[\$\:]'
+        # and if we found one
+        if ($toParameterName) {
+            # we map that parameter to the Nth argument.
+            $mappedParameters[$toParameterName] = $argList[$argNumber]
+        } else {
+            break
+        }
+    })
+
+
+    # Then we go look up the list of commands
+    $commandList = @(foreach ($command in $ToDo.Commands) {        
+        if ($command -is [string] -and 
+            $command -match '^[\:\$]'
+        ) {  
+            $argName = $command -replace '[\:\$]'            
+            if ($argName -eq 'args') {
+                $argList
+            }
+            elseif ($mappedParameters.Contains("`$$argName")) {
+                $mappedParameters["`$$argName"]
+            } else {
+                Write-Warning "Unknown variable $command"
+            }            
+        } else {
+            $command
+        }
+    })
+
+    $this.Go($commandList)    
+}
+
+if (-not $this.ToDo) {
+    Update-TypeData -TypeName Turtle -MemberName ToDo -MemberType NoteProperty -Value ([Ordered]@{}) -Force
+}
+
+$this.ToDo.$functionName = [Ordered]@{
+    Commands = $toDefinition
+    Parameters = $toParameters
+}
+
+Update-TypeData -TypeName Turtle -MemberType ScriptMethod -MemberName $functionName -Force -Value ([ScriptBlock]::Create(
+    $scriptBlock
+))
+
+return 
+
+                    </Script>
+      </ScriptMethod>
+      <ScriptMethod>
         <Name>ToString</Name>
         <Script>
                         &lt;#
@@ -5164,6 +6631,36 @@ $deltaY = $ty - $this.Position.Y
 $angle = [Math]::Atan2($deltaY, $deltaX) * 180 / [Math]::PI
 # Return the angle minus the current heading (modulo 360)
 return $angle - ($this.Heading % 360)
+
+                    </Script>
+      </ScriptMethod>
+      <ScriptMethod>
+        <Name>Tri</Name>
+        <Script>
+                        &lt;#
+.SYNOPSIS
+    Equilateral Triangle
+.DESCRIPTION
+    Draws an equilateral triangle with Turtle.
+.LINK
+    https://logothings.github.io/logothings/logo/Tri-agons.html
+#&gt;
+param(
+# The length of each side
+[double]
+$Side = (
+    Get-Random -Minimum 1 -Maximum 42
+) * (
+    1, -1 | Get-Random
+)
+)
+
+$turtle = $this
+if (-not $turtle) { $turtle = turtle }
+foreach ($n in 1..3) {
+    $turtle = $turtle.Forward($Side).Rotate(360/3)    
+}
+return $turtle
 
                     </Script>
       </ScriptMethod>
@@ -5280,6 +6777,56 @@ return $this.LSystem('F++F++F',  [Ordered]@{
     '-'     = { $this.Rotate($Angle*-1)}
     'F'     = { $this.Forward($Size) }
 })
+
+                    </Script>
+      </ScriptMethod>
+      <ScriptMethod>
+        <Name>TriTri</Name>
+        <Script>
+                        &lt;#
+.SYNOPSIS
+    Triagons
+.DESCRIPTION
+
+.NOTES
+    This example was originally written by [Cynthia Solomon](https://en.wikipedia.org/wiki/Cynthia_Solomon)
+
+    Cynthia Solomon is one of the remaining creators of Turtle Graphics.
+
+    We all owe them a huge debt.    
+.LINK
+    https://logothings.github.io/logothings/logo/Tri-agons.html
+#&gt;
+param(
+[double]
+$Step = (
+    Get-Random -Minimum 1 -Maximum 42
+) * (
+    1, -1 | Get-Random
+),
+
+[int]
+$StepCount = (
+    Get-Random -Minimum 1 -Maximum 120
+),
+
+# The spread between triangles.
+[double]
+$Spread = $(Get-Random -Minimum -4.2 -Maximum 4.2)
+)
+
+if (-not $StepCount) { $StepCount = 1 }
+if (-not $this) {$this = turtle}
+$turtle = $this
+foreach ($stepNumber in 1..$([Math]::Abs($StepCount))) {
+    foreach ($n in 1..3) {
+        $turtle = $turtle.Forward($Step).Rotate(360/3)
+    }
+    $turtle = $turtle.Rotate(360/$stepCount).Forward($Spread)
+}
+
+return $turtle
+
 
                     </Script>
       </ScriptMethod>
@@ -5681,6 +7228,200 @@ $this.Attribute['class'] = $this.SVGAttribute['class'] = $this.PathAttribute['cl
                     </GetScriptBlock>
       </ScriptProperty>
       <ScriptProperty>
+        <Name>CSS</Name>
+        <GetScriptBlock>
+                        &lt;#
+.SYNOPSIS
+    Gets a Turtle's CSS
+.DESCRIPTION
+    Get's a Turtle's CSS.
+
+    This is any Turtle's `style`, without an enclosing tag.
+.EXAMPLE
+    turtle style @{
+        ".big"= @{
+            'font-size'='2rem'
+        }
+    } @{
+        ".bigger"= @{
+            'font-size'='3rem'
+        }
+    } @{
+        ".biggest"= @{
+            'font-size'='4rem'
+        }
+    } css
+.EXAMPLE
+    turtle keyframe ([Ordered]@{
+        'slide-in' = [Ordered]@{
+            from = [Ordered]@{
+                translate = "-150vw 0"
+                scale = "200% 1"            
+            }
+            to = [Ordered]@{
+                translate = "0 0" 
+                scale = "100% 1"
+            }
+        }
+    }) css
+#&gt;
+param()
+
+$element = $this.Style
+if ($element.Style -is [string]) {
+    return $element.Style
+}
+                    </GetScriptBlock>
+        <SetScriptBlock>
+                        &lt;#
+.SYNOPSIS
+    Sets a Turtle's CSS
+.DESCRIPTION
+    Set's a Turtle's CSS.
+
+    This is any Turtle's `style`, without an enclosing tag.
+.EXAMPLE
+    turtle css @{
+        ".big"= @{
+            'font-size'='2rem'
+        }
+    } @{
+        ".bigger"= @{
+            'font-size'='3rem'
+        }
+    } @{
+        ".biggest"= @{
+            'font-size'='4rem'
+        }
+    } css
+.EXAMPLE
+    turtle keyframe ([Ordered]@{
+        'slide-in' = [Ordered]@{
+            from = [Ordered]@{
+                translate = "-150vw 0"
+                scale = "200% 1"            
+            }
+            to = [Ordered]@{
+                translate = "0 0" 
+                scale = "100% 1"
+            }
+        }
+    }) css
+#&gt;
+param()
+
+# This just sets the style property.
+$this.Style = @(
+    # after unrolling arguments 
+    $args | . { process { $_ }}
+)
+
+                    </SetScriptBlock>
+      </ScriptProperty>
+      <ScriptProperty>
+        <Name>Curvature</Name>
+        <GetScriptBlock>
+                        &lt;#
+.SYNOPSIS
+    Gets a Turtle's Curvature
+.DESCRIPTION
+    Gets the curvature of the steps.
+
+    If no curvature is set, the turtle will draw straight lines.
+    
+    If a curvature is set, the turtle will draw cubic bezier curves.
+
+    A curvature set to zero will draw what looks like a straight line.
+.LINK
+    Turtle.StepCurve
+#&gt;
+return $this.'#Curvature'
+
+                    </GetScriptBlock>
+        <SetScriptBlock>
+                        &lt;#
+.SYNOPSIS
+    Sets a Turtle's Curvature
+.DESCRIPTION
+    Sets the curvature of the steps.
+
+    If no curvature is set, the turtle will draw straight lines.
+    
+    If a curvature is set, the turtle will draw cubic bezier curves.
+
+    A curvature set to zero will draw what looks like a straight line
+.LINK
+    Turtle.StepCurve
+#&gt;
+param([double]$Curve)
+
+$this | Add-Member NoteProperty '#Curvature' $Curve -Force
+
+                    </SetScriptBlock>
+      </ScriptProperty>
+      <ScriptProperty>
+        <Name>CurveType</Name>
+        <GetScriptBlock>
+                        &lt;#
+.SYNOPSIS
+    Sets a Turtle's Curvature
+.DESCRIPTION
+    Sets the curvature of the steps.
+
+    If no curvature is set, the turtle will draw straight lines.
+    
+    If a curvature is set, the turtle will draw cubic bezier curves.
+
+    A curvature set to zero will draw what looks like a straight line.
+.LINK
+    Turtle.StepCurve
+#&gt;
+param()
+
+return $this.'#CurveType'
+
+
+
+                    </GetScriptBlock>
+        <SetScriptBlock>
+                        &lt;#
+.SYNOPSIS
+    Sets a Turtle's Curvature
+.DESCRIPTION
+    Sets the curvature of the steps.
+
+    If no curvature is set, the turtle will draw straight lines.
+    
+    If a curvature is set, the turtle will draw cubic bezier curves.
+
+    A curvature set to zero will draw what looks like a straight line.
+.LINK
+    Turtle.StepCurve
+#&gt;
+param(
+# The type of curve.
+# To clear this value, pass a blank.
+[ValidateSet(
+    's', 'SimpleCurve',
+    'q', 'QuadraticCurve',
+    'c', 'CubicCurve',
+    'l', 'LineCurve',
+    't', 'ToCurve',
+    ''
+)]
+[string]$CurveType = ''
+)
+
+if ($CurveType) {
+    $this | Add-Member NoteProperty '#CurveType' $CurveType -Force
+} else {
+    $this.psobject.properties.Remove('#CurveType')
+}
+
+
+                    </SetScriptBlock>
+      </ScriptProperty>
+      <ScriptProperty>
         <Name>DataBlock</Name>
         <GetScriptBlock>
                         &lt;#
@@ -5883,12 +7624,40 @@ if (($this.'.Duration' -is [TimeSpan]) -and $this.PathAnimation) {
 .EXAMPLE
     # We can put a turtle inside of an aribtrary element
     turtle SpiderWeb element '&lt;div /&gt;'
+.EXAMPLE
+    # If we just define text and ask for an element, we get a paragraph (`&lt;p&gt;`)
+    turtle text "hello world" element
+.EXAMPLE
+    # If we just define markdown and ask for an element, we get an `&lt;article&gt;`
+    turtle markdown "# hello world" element
 #&gt;
+param()
 
-# If we have set an element name
-if ($this.'.Element'.ElementName) {
+# The Turtle can be rendered in many elements.
 
-    # make this little filter to recursively turn the element back into XML
+# We can render the turtle in an arbitrary 
+
+filter asXmlOrText {
+    $asXml = $_ -as [xml]
+    if ($asXml) { $asXml } else { $_ }
+}
+
+filter addAttributes {
+    if (-not $this.Attribute.Count) { return }
+    ' ' + (@(foreach ($attr in $this.Attribute.GetEnumerator()) {
+        if ($attr.Key -match '/') { continue }
+        "$($attr.Key)='$(
+            [Web.HttpUtility]::HtmlAttributeEncode($attr.Value)
+        )'"
+    }) -join ' ')
+}
+
+$turtleStyle = $this.Style
+
+# If we have set an element
+if ($this.'#Element') {
+
+    # make this little filter to recursively turn the element back into markup
     filter toElement {
         $in = $_
         # If the input was a dictionary with an element name
@@ -5910,9 +7679,47 @@ if ($this.'.Element'.ElementName) {
                 }
             )&gt;$(
                 # Now include any child elements.
-                # First, if we have drawn anything in our turtle, include that
-                if ($this.Steps -or $this.Text -or $this.Turtles.Count) {
-                    $this.SVG.OuterXml
+
+                # If this defines any steps or text
+                if ($this.Steps -or $this.Text) {
+                    $this.SVG.OuterXml # we will need SVG
+                }                
+                elseif ($this.Markdown) {
+                    $this.Markdown -join [Environment]::NewLine |
+                        ConvertFrom-Markdown |
+                            Select-Object -ExpandProperty Html
+                }
+                elseif (
+                    # Otherwise, if the Turtle has turtles
+                    $this.Turtles.Count
+                ) {
+                    # Go to each turtle
+                    foreach ($child in $this.Turtles.Values) {
+
+                        # Get it's element
+                        $childElement = $child.Element
+
+                        # That element could be XML or an XML Fragment
+                        if ($childElement.OuterXml) {
+                            # if so, that's our child element
+                            $childElement.OuterXml
+                        } elseif ($childElement.Markdown) {
+                            "&lt;article&gt;$(
+                                $childElement.Markdown -join [Environment]::Newline |
+                                    ConvertFrom-Markdown
+                            )&lt;/article&gt;"
+                        } elseif ($childElement) {
+                            # It could also be another series of elements
+                            # Stringify them
+                            "$childElement"
+                        }
+                        else {
+                            # Otherwise, presume the child did not expose an element
+                            # (aka, it wasn't a Turtle)
+                            # and output the child as a string.
+                            "$child"
+                        }                        
+                    }
                 }
                 @(foreach ($childCollection in 'child','ChildNodes','Children','Content') {
                     if (-not $in.$childCollection) {
@@ -5928,7 +7735,11 @@ if ($this.'.Element'.ElementName) {
                         } elseif ($child -is [Collections.IDictionary] -and $child.ElementName) {
                             # and dictionaries with an element name will recurisvely call ourselves.
                             $child | &amp; $MyInvocation.MyCommand.ScriptBlock
-                        } else {
+                        } 
+                        elseif ($child -is [Xml.XmlText]) {
+                            [Security.SecurityElement]::Escape($child.InnerText)
+                        }
+                        else {
                             # Any other input will be stringified
                             "$child"
                         }
@@ -5937,22 +7748,41 @@ if ($this.'.Element'.ElementName) {
                 }) -join ([Environment]::NewLine)
             )&lt;/$($in.ElementName)&gt;"
         }
-        if ($_ -is [string]) {
-            $_
+        elseif ($in -is [string]) {
+            $in
+        }
+        elseif ($in -is [object[]]) {
+            foreach ($inin in $in) {
+                "$inin"
+            }
         }
     }
 
-    $elementMarkup = $this.'.Element' | toElement
-    $elementXml = $elementMarkup -as [xml]
-    if ($elementXml) {
-        $elementXml
-    } else {
-        $elementMarkup
-    }
-    return
+    $elementMarkup = $this.'#Element' | toElement
+
+    return $elementMarkup | asXmlOrText
+}
+elseif ($this.Markdown) {
+    $article = "&lt;article$(addAttributes)&gt;$(
+        $this.Markdown -join [Environment]::NewLine |
+            ConvertFrom-Markdown |
+                Select-Object -ExpandProperty Html
+    )&lt;/article&gt;"
+    return $article | asXmlOrText
+}
+elseif ($this.Text -and -not $this.Steps) {
+    $paragraph = "&lt;p$(addAttributes)&gt;$([Security.SecurityElement]::Escape($this.Text))&lt;/p&gt;"
+    return $paragraph | asXmlOrText
+}
+elseif ($turtleStyle -and -not $this.Steps) {
+    # Fun factoid:
+    # Most of CSS will work in XML, but not all.
+    # Any syntax references (i.e. `&lt;color&gt;`) do not work if XML encoded.
+    # Therefore, we should return this element as string
+    return "&lt;style&gt;$($turtleStyle.style)&lt;/style&gt;"
 }
 else {
-    return $this.SVG    
+    return $this.SVG
 }
 
 return
@@ -5978,12 +7808,24 @@ return
 .EXAMPLE
     # We can put a turtle inside of an aribtrary element
     turtle SpiderWeb element '&lt;div /&gt;'
+.EXAMPLE
+    turtle element "
+        &lt;&gt;
+            &lt;Example /&gt;
+            &lt;Links /&gt;
+        &lt;/&gt;
+    " element
 #&gt;
 
 param()
 
-if (-not $this.'.Element') {
-    $this | Add-Member NoteProperty '.Element' -Value ([Ordered]@{
+if (-not $this) {
+    $this = turtle
+}
+
+# If we have not set an element, initialize it to a property bag.
+if (-not $this.'#Element') {
+    $this | Add-Member NoteProperty '#Element' -Value ([Ordered]@{
         ElementName=''
         Attribute=$this.Attribute
         Children=@()
@@ -5992,53 +7834,53 @@ if (-not $this.'.Element') {
 
 $unrolledArgs = $args |. {process { $_ }}
 
-foreach ($element in $unrolledArgs){
+$elements = @(foreach ($element in $unrolledArgs){
     if ($element -is [string] -and 
         (-not ($element -as [xml])) -and 
-        $element -notmatch '\s'
+        $element -notmatch '[\&lt;\&gt;\s]'
     ) {
-        $this.'.Element'.ElementName = $Element
+        $this.'#Element'.ElementName = $Element
         continue
     }
 
-    if ($element -is [xml] -or $Element -as [xml]) {
-        if ($Element -isnot [xml]) {
-            $element = $Element -as [xml]
-        }
-        $this.'.Element'.ElementName = $Element.ChildNodes[0].LocalName
+    if ($element -is [xml]) {        
+        $this.'#Element'.ElementName = $Element.ChildNodes[0].LocalName
         foreach ($attribute in $element.ChildNodes[0].Attributes) {
-            $this.'.Element'.Attribute[$attribute.Name] = $attribute.Value
+            $this.'#Element'.Attribute[$attribute.Name] = $attribute.Value
         }
         foreach ($grandchild in $element.ChildNodes[0].ChildNodes) {
-            $this.'.Element'.Children += $grandchild
+            $this.'#Element'.Children += $grandchild
         }
         continue
     }
-    
-    if ($element -is [Collections.IDictionary]) {
+        
+    if ($element -is [Collections.IDictionary]) {        
         $elementKeys = 'ElementName','Name','E'
+        
         foreach ($potentialName in $elementKeys) {
             if ($element.$potentialName) {
-                $this.'.Element'.ElementName = $element.$potentialName
+                $this.'#Element'.ElementName = $element.$potentialName
                 break
-            }        
+            }
         }
+
         $attributeKeys = 'Attribute', 'Attributes', 'A'
         foreach ($potentialAttributeName in $attributeKeys) {
             if ($element.$potentialAttributeName -is [Collections.IDictionary] -and 
                 $element.$potentialAttributeName.Count) {
                 foreach ($attributeName in $element.$potentialAttributeName.Keys) {
-                    $this.'.Element'.Attribute[$attributeName] = $element.$potentialAttributeName[$attributeName]
+                    $this.'#Element'.Attribute[$attributeName] = $element.$potentialAttributeName[$attributeName]
                 }
                 break
             }
         }
+
         $childKeys = 'Child', 'Children', 'ChildNodes','Content', 'C'
         
         foreach ($potentialChildrenName in $childKeys) {
             $children = $element.$potentialChildrenName
             if (-not $children) { continue }
-            $this.'.Element'.Children += $children
+            $this.'#Element'.Children += $children
             break
         }
 
@@ -6054,18 +7896,24 @@ foreach ($element in $unrolledArgs){
             if ($elementValue -is [ValueType] -or (
                 $elementValue -is [string] -and $elementValue -notmatch '[\r\n]'
             )) {
-                $this.'.Element'.Attribute[$elementKey] = $elementValue
+                $this.'#Element'.Attribute[$elementKey] = $elementValue
             }
         }
         continue        
     }
-
+    
     if ($elementName) {
-        
-    }
+        $this.'#Element'.ElementName = $element
+    } else {
+        $element
+    }    
+})
+
+if ($elements) {
+    $this.'#Element' = $elements
 }
 
-
+return $this
                     </SetScriptBlock>
       </ScriptProperty>
       <ScriptProperty>
@@ -6095,8 +7943,8 @@ foreach ($element in $unrolledArgs){
 .EXAMPLE
     turtle flower fill red green blue fillrule evenodd show
 #&gt;
-if ($this.'.Fill') { 
-    return $this.'.Fill'
+if ($this.'#fill') { 
+    return $this.'#fill'
 }
 return 'transparent'
                     </GetScriptBlock>
@@ -6169,6 +8017,9 @@ if ($fill.Count -gt 1) {
             }
         }
         # Otherwise output the color
+        elseif ($this.Palette.$color) {
+            $this.Palette.$color
+        }
         else {
             $color
         }
@@ -6180,7 +8031,7 @@ if ($fill.Count -gt 1) {
     # If our count is one
     if ($fill.Count -eq 1) {
         # it's not really going to be a gradient, so just use the one color.
-        $this | Add-Member -MemberType NoteProperty -Name '.Fill' -Value $Fill -Force
+        $this | Add-Member -MemberType NoteProperty -Name '#fill' -Value $Fill -Force
         return    
     }
 
@@ -6213,11 +8064,28 @@ if ($fill.Count -gt 1) {
     $this.Defines += $Gradient
     # and set fill to this gradient.
     $fill = "url(`"#$($gradientAttributes.id)`")"
-}
-if (-not $this.'.Fill') {
-    $this | Add-Member -MemberType NoteProperty -Name '.Fill' -Value $Fill -Force
 } else {
-    $this.'.Fill' = $Fill
+    $fill = @(
+        switch ($fill) {
+            random {
+                "#{0:x6}" -f (Get-Random -max 0xffffff)
+            }                        
+            default {
+                if ($this.Palette.$_) {
+                    $this.Palette.$_
+                } else {
+                    $_
+                }
+                
+            }
+        }
+    )
+}
+
+if (-not $this.'#fill') {    
+    $this | Add-Member -MemberType NoteProperty -Name '#fill' -Value $fill -Force
+} else {
+    $this.'#fill' = $Fill
 }
                     </SetScriptBlock>
       </ScriptProperty>
@@ -6487,11 +8355,18 @@ if ($this.'.ViewBox') {
 }
 
 $viewY = $this.Maximum.Y + ($this.Minimum.Y * -1)
-return $viewY
 
-
-
-
+if (-not $viewY -and $this.Turtles) {
+    $Max = 0 
+    foreach ($turtle in $this.Turtles.Values) {
+        if ($turtle.Height -gt $max) {
+            $max = $turtle.Height
+        }
+    }
+    return $max
+} else {
+    return $viewY
+}
                     </GetScriptBlock>
         <SetScriptBlock>
                         &lt;#
@@ -6802,7 +8677,9 @@ foreach ($pathStep in $pathSteps) {
             # This takes no parameters
             # Instead it tries to close the shape.
             # It draws a line back to the last location stack
-            $closePosition = $startStack.Pop()
+            $closePosition = 
+                if ($startStack.Count) { $startStack.Pop() }
+                else { [Numerics.Vector2]::New(0,0) }
             $delta = $closePosition - $currentPosition
             [PSCustomObject]@{
                 PSTypeName='Turtle.History'
@@ -6865,7 +8742,21 @@ if ($null -eq $this.'.IsPenDown') {
       <ScriptProperty>
         <Name>JPEG</Name>
         <GetScriptBlock>
-                        $chromiumNames = 'chromium','chrome'
+                        &lt;#
+.SYNOPSIS
+    Gets the Turtle as a JPEG
+.DESCRIPTION
+    Gets the Turtle as a JPEG image.
+
+    This will only rasterize the Turtle's SVG.
+.NOTES
+    This will not work if `$env:TURTLE_BOT` is set.    
+#&gt;
+if ($env:TURTLE_BOT) {
+    return 
+}
+
+$chromiumNames = 'chromium','chrome'
 foreach ($browserName in $chromiumNames) {
     $chromiumCommand = 
         $ExecutionContext.SessionState.InvokeCommand.GetCommand($browserName,'Application')
@@ -7054,6 +8945,35 @@ if (-not $joinedArgs) {
     $this.Attribute['systemLanguage'] = $joinedArgs
     $this.SVGAttribute['systemLanguage'] = $joinedArgs
 }
+
+                    </SetScriptBlock>
+      </ScriptProperty>
+      <ScriptProperty>
+        <Name>Markdown</Name>
+        <GetScriptBlock>
+                        &lt;#
+.SYNOPSIS
+    Gets a Turtle's Markdown
+.DESCRIPTION
+    Gets the Markdown property of a Turtle.
+#&gt;
+param()
+
+return $this.'#Markdown'
+
+                    </GetScriptBlock>
+        <SetScriptBlock>
+                        &lt;#
+.SYNOPSIS
+    Sets a Turtle's Markdown
+.DESCRIPTION
+    Sets the Markdown property of a Turtle.
+#&gt;
+param()
+
+$unrolledArgs = @($args | . { process { $_ } })
+if (-not $this) { $this = turtle }
+$this | Add-Member NoteProperty '#Markdown' $unrolledArgs -Force
 
                     </SetScriptBlock>
       </ScriptProperty>
@@ -7447,6 +9367,51 @@ $this | Add-Member NoteProperty '.Opacity' $Opacity -Force
                     </SetScriptBlock>
       </ScriptProperty>
       <ScriptProperty>
+        <Name>Palette</Name>
+        <GetScriptBlock>
+                        &lt;#
+.SYNOPSIS
+    Gets a Turtle's Palette
+.DESCRIPTION
+    Gets a Turtle's Palette.
+
+    A Palette is a custom list of properties that should describe colors.
+
+    This will generate a CSS palette, available in the `.style` and `.css` properties.
+    
+    This will also allow the color names in the palette to be used in `.stroke` and `.fill` values.
+#&gt;
+return $this.'#Palette'
+
+                    </GetScriptBlock>
+        <SetScriptBlock>
+                        &lt;#
+.SYNOPSIS
+    Sets a Turtle's Palette
+.DESCRIPTION
+    Sets a Turtle's Palette.
+
+    A Palette is a custom list of properties that should describe colors.
+
+    This will generate a CSS palette, available in the `.style` and `.css` properties.
+    
+    This will also allow the color names in the palette to be used in `.stroke` and `.fill` values.
+#&gt;
+param(
+[Collections.IDictionary]
+$Palette
+)
+
+if (-not $this.'#Palette') {
+    $this | Add-Member NoteProperty '#Palette' ([Ordered]@{})    
+}
+
+foreach ($key in $Palette.Keys) {
+    $this.'#Palette'[$key] = $Palette[$key]
+}
+                    </SetScriptBlock>
+      </ScriptProperty>
+      <ScriptProperty>
         <Name>PathAnimation</Name>
         <GetScriptBlock>
                         &lt;#
@@ -7622,7 +9587,8 @@ $this |  Add-Member -MemberType NoteProperty -Force -Name '.PathClass' -Value @(
 .EXAMPLE
     turtle square 42 pathdata
 #&gt;
-@(
+if ($this.'#PathData') { return $this.'#PathData'} 
+@(    
     # Let's call this trick Schrödinger's rounding.
     # We want to be able to render our shapes with a custom precision
     # but we don't want to slow down in rounding or only be able to round once.
@@ -7688,6 +9654,37 @@ $this |  Add-Member -MemberType NoteProperty -Force -Name '.PathClass' -Value @(
     }    
 ) -join ' '
                     </GetScriptBlock>
+        <SetScriptBlock>
+                        &lt;#
+.SYNOPSIS
+    Sets our Turtle's path
+.DESCRIPTION
+    Sets the path data of this Turtle's movements.
+    
+    This is the shape this turtle will draw.
+.NOTES
+    Turtle Path data is represented as a
+    [SVG path](https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorials/SVG_from_scratch/Paths).
+    
+    This format can also be used as a [Path2D](https://developer.mozilla.org/en-US/docs/Web/API/Path2D/Path2D) in a Canvas element.
+
+    It can also be used in WPF, where it is simply called [Path Markup](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/graphics-multimedia/path-markup-syntax)
+.LINK
+    https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorials/SVG_from_scratch/Paths
+.LINK
+    https://developer.mozilla.org/en-US/docs/Web/API/Path2D/Path2D
+.LINK
+    https://learn.microsoft.com/en-us/dotnet/desktop/wpf/graphics-multimedia/path-markup-syntax?wt.mc_id=MVP_321542    
+.EXAMPLE
+    turtle square 42 pathdata
+#&gt;
+param($value)
+
+$unrolledValue = $value | . { process  { $_ }}
+
+$this | Add-Member NoteProperty '#PathData' -Force -PassThru  -Value "$($unrolledValue -join ' ')"
+
+                    </SetScriptBlock>
       </ScriptProperty>
       <ScriptProperty>
         <Name>PathElement</Name>
@@ -8220,7 +10217,20 @@ $this | Add-Member -MemberType NoteProperty -Force -Name '.PatternTransform' -Va
       <ScriptProperty>
         <Name>PNG</Name>
         <GetScriptBlock>
-                        $chromiumNames = 'chromium','chrome'
+                        &lt;#
+.SYNOPSIS
+    Gets the Turtle as a PNG
+.DESCRIPTION
+    Gets the Turtle as a PNG.
+
+    This will only rasterize the Turtle's SVG.
+.NOTES
+    This will not work if `$env:TURTLE_BOT` is set.    
+#&gt;
+if ($env:TURTLE_BOT) {
+    return 
+}
+$chromiumNames = 'chromium','chrome'
 foreach ($browserName in $chromiumNames) {
     $chromiumCommand = 
         $ExecutionContext.SessionState.InvokeCommand.GetCommand($browserName,'Application')
@@ -8536,15 +10546,15 @@ foreach ($step in $steps) {
     turtle square 42 stroke '#4488ff'
 .EXAMPLE
     # Draw a red, green, blue gradient
-    turtle square 42 stroke red green blue show
+    turtle square 42 stroke red green blue
 .EXAMPLE
     # Draw a red, green, blue linear gradient
-    turtle square 42 stroke red green blue linear show
+    turtle square 42 stroke red green blue linear
 .EXAMPLE
-    turtle flower stroke red green blue strokerule evenodd show         
+    turtle flower stroke red green blue 
 #&gt;
-if ($this.'.Stroke') {
-    return $this.'.Stroke'
+if ($this.'#Stroke') {
+    return $this.'#Stroke'
 } else {
     return 'currentcolor'
 }
@@ -8618,6 +10628,9 @@ if ($stroke.Count -gt 1) {
             }
         }
         # Otherwise output the color
+        elseif ($this.Palette.$color) {
+            $this.Palette.$color
+        }
         else {
             $color
         }
@@ -8629,7 +10642,7 @@ if ($stroke.Count -gt 1) {
     # If our count is one
     if ($stroke.Count -eq 1) {
         # it's not really going to be a gradient, so just use the one color.
-        $this | Add-Member -MemberType NoteProperty -Name '.Stroke' -Value $stroke -Force
+        $this | Add-Member -MemberType NoteProperty -Name '#stroke' -Value $stroke -Force
         return    
     }
 
@@ -8662,14 +10675,30 @@ if ($stroke.Count -gt 1) {
     $this.Defines += $Gradient
     # and set stroke to this gradient.
     $stroke = "url(`"#$($gradientAttributes.id)`")"
-}
-if (-not $this.'.stroke') {
-    $this | Add-Member -MemberType NoteProperty -Name '.Stroke' -Value $stroke -Force
 } else {
-    $this.'.stroke' = $stroke
+    $stroke = @(
+        switch ($stroke) {
+            random {
+                "#{0:x6}" -f (Get-Random -max 0xffffff)
+            }                        
+            default {
+                if ($this.Palette.$_) {
+                    $this.Palette.$_
+                } else {
+                    $_
+                }
+                
+            }
+        }
+    )
+}
+if (-not $this.'#stroke') {
+    $this | Add-Member -MemberType NoteProperty -Name '#stroke' -Value $stroke -Force
+} else {
+    $this.'#stroke' = $stroke
 }
 
-if (($this.'.stroke' -notmatch '(?&gt;currentColor|context)')) {
+if (($this.'#stroke' -notmatch '(?&gt;currentColor|context)')) {
     $this.PathClass = @($this.PathClass) -ne 'foreground-stroke'
 }
                     </SetScriptBlock>
@@ -8704,29 +10733,114 @@ $this | Add-Member -MemberType NoteProperty -Force -Name '.StrokeWidth' -Value $
 #&gt;
 param()
 
-if (-not $this.'.style') {
-    $this | Add-Member NoteProperty '.style' @() -Force
+# If we don't already have a list of styles
+if (-not $this.'#style') {
+    # Initialize one
+    $this | Add-Member NoteProperty '#style' @() -Force
 }
 
+
+# Several parts of &lt;style&gt; come from properties.
+# This will apply these properties before applying any custom styles
+
+# These include:
+# * `.Keyframe`
 $keyframe = $this.Keyframe
+# * `.Variable`
 $myVariables = $this.Variable
+# * `.Palette`
+$palette = $this.Palette
+
+if ($palette) {
+    filter GetLuma {
+        $colorString = $_
+        # Convert the background color to a uint32
+        $rgb = ($colorString -replace "#", "0x" -replace ';') -as [int32]
+                
+        # Get each value as a percent:        
+        $r = ([float][byte](($rgb -band 0xff0000) -shr 16)/255)
+        $g = ([float][byte](($rgb -band 0x00ff00) -shr 8)/255)
+        $b = ([float][byte]($rgb -band 0x0000ff)/255)
+                            
+        # Calculate the luma of the background color
+        0.2126 * $R + 0.7152 * $G + 0.0722 * $B    
+    } 
+    
+    $measureLumas = 
+        @($palette.Values) -match '^#' | 
+            GetLuma |
+                Measure-Object -Minimum -Maximum -Average -StandardDeviation
+    
+}
+
+# Variables can have any type
 $cssTypePattern = '^(?&lt;type&gt;\&lt;[\w-].+?\&gt;)[\:\=]?'
-$myCssVariables = foreach ($variableKey in $myVariables.Keys -match '^--') {
-    $variableValue = $myVariables[$variableKey]            
-    if ($variableValue -match $cssTypePattern) {
-        $variableValue = $variableValue -replace $cssTypePattern
-        "@property $variableKey { syntax: '$(
-            [Security.SecurityElement]::Escape($matches.type)
-        )'; initial-value: $($variableValue -replace $cssTypePattern)}"
+
+$myCssVariables = @(    
+    if ($palette) {
+        # First up: palettes.
+        foreach ($color in $palette.Keys) {
+            # Declare a CSS property for each item in the palette.
+            # Palettes (mostly) presume a type
+            "@property --$($color -replace '^--'){ syntax: '$(            
+                [Security.SecurityElement]::Escape($(            
+                    if ($palette[$color] -match '^\s{0,}[''"]') {
+                        '*'
+                    } 
+                    elseif ($palette[$color] -match '^\s{0,}\#[a-f0-9]+\s{0,}$') {
+                        '&lt;color&gt;'
+                    }
+                    elseif ($palette[$color].GetType().IsPrimative) {
+                        '&lt;number&gt;'
+                    }
+                    else {
+                        '&lt;color&gt;'
+                    } 
+                ))
+            )';initial-value: $(
+                if ($palette[$color] -is [bool]) {
+                    $palette[$color] -as [int]
+                } else {
+                    $palette[$color]
+                }            
+            );inherits:true}"
+        }        
     }
-    "$variableKey",':', $variableValue -join ''
-}
+    
+
+    # Next up, actual variables.
+    foreach ($variableKey in $myVariables.Keys -match '^--') {
+        $variableValue = $myVariables[$variableKey]
+        if ($variableValue -match $cssTypePattern) {
+            $variableValue = $variableValue -replace $cssTypePattern
+            "@property $variableKey { syntax: '$(
+                [Security.SecurityElement]::Escape($matches.type)
+            )';initial-value:$($variableValue -replace $cssTypePattern)}"
+        }
+        "$variableKey",':', $variableValue -join ''
+    }
+)
+
 $styleElementParts = @(
-if ($myCssVariables) {
-    "#$($this.id)-path, #$($this.id)-text {"
-        ($myCssVariables -join (';' + [Environment]::NewLine + (' ' * 4)))
-    "}"            
+if ($palette) {              
+    ":root {"        
+        "  color-scheme: $(
+            if ($measureLumas.Maximum -ge 0.4) { 'light' }
+        ) $(
+            if ($measureLumas.Minimum -lt 0.4) { 'dark' }
+        );"
+
+        # Declare palette variables explicitly, 
+        # in case `syntax: '&lt;color&gt;'` was unrecognized.
+        foreach ($color in $palette.Keys) {
+            "  --$($color -replace '^--'): $($palette[$color]);"
+        }
+    "}"
 }
+if ($myCssVariables) {
+    $myCssVariables -join (';' + [Environment]::NewLine)
+}
+
 foreach ($keyframeName in $keyframe.Keys) {
     $keyframeKeyframes = $keyframe[$keyframeName]
     "@keyframes $keyframeName {"
@@ -8746,8 +10860,8 @@ foreach ($keyframeName in $keyframe.Keys) {
     "    animation-iteration-count: infinite;"
     "}"
 }
-if ($this.'.Style') {
-    "$($this.'.Style' -join (';' + [Environment]::NewLine))"
+if ($this.'#Style') {
+    "$($this.'#Style' -join (';' + [Environment]::NewLine))"
 }
 ) 
 
@@ -8756,13 +10870,15 @@ if ($styleElementParts) {
     try {
         # so if we have an error with unescaped content
         return [xml]@("&lt;style&gt;"
-        $styleElementParts -join [Environment]::NewLine
+            ($styleElementParts -join [Environment]::NewLine -replace '\};','}')
         "&lt;/style&gt;")    
     } catch {
         # catch it and escape the content
         return [xml]@(
             "&lt;style&gt;"
-                [Security.SecurityElement]::Escape($styleElementParts -join [Environment]::NewLine)
+                [Security.SecurityElement]::Escape(
+                    ($styleElementParts -join [Environment]::NewLine -replace '\};','}')
+                )
             "&lt;/style&gt;"
         )
     }
@@ -8770,7 +10886,7 @@ if ($styleElementParts) {
     return ''
 }
 
-return $this.'.style'
+return $this.'#Style'
                     </GetScriptBlock>
         <SetScriptBlock>
                         &lt;#
@@ -8785,7 +10901,9 @@ return $this.'.style'
 .EXAMPLE
     turtle style abc
 .EXAMPLE
-    turtle style "@import url('https://fonts.googleapis.com/css?family=Abel')" text 'Hello World' textattribute @{'font-family'='Abel';'font-size'='3em'} fill 'red' save ./t.png show 
+    turtle style "@import url('https://fonts.googleapis.com/css?family=Abel')" text 'Hello World' textattribute @{
+        'font-family'='Abel';'font-size'='3em'
+    } fill 'red'
 #&gt;
 param(
 [PSObject[]]
@@ -8850,10 +10968,10 @@ filter toCss {
     }
 }
 
-if (-not $this.'.style') {
-    $this | Add-Member NoteProperty '.style' @() -Force 
+if (-not $this.'#Style') {
+    $this | Add-Member NoteProperty '#Style' @() -Force 
 }
-$this.'.style' += $style |toCss
+$this.'#Style' += $style |toCss
 
 
                     </SetScriptBlock>
@@ -9452,8 +11570,8 @@ foreach ($v in $value) {
     } elseif ($v.pstypenames -contains 'Turtle') {
         # If it was a turtle, just add it
 
-        # If the turtle had an ID, use it
-        if ($v.ID -ne 'Turtle') {
+        # If the turtle had a non-timestamp id, use it
+        if ($v.ID -notmatch 'turtle-\d{18,}') {
             $this.'.Turtles'[$v.ID] = $v
         } else {
             # otherwise, provide it an auto incremented ID
@@ -9545,9 +11663,8 @@ $viewBox = ($this.Maximum - $this.Minimum)
 $precision = $this.Precision
 filter roundToPrecision { [Math]::Round($_, $precision)}
 
-
-$viewX = [Math]::Round($viewBox.X, 10)
-$viewY = [Math]::Round($viewBox.Y, 10)
+$viewX = [Math]::Round($viewBox.X, $precision)
+$viewY = [Math]::Round($viewBox.Y, $precision)
 
 if ($viewX -and -not $viewY) {
     $viewY = $viewX
@@ -9556,11 +11673,31 @@ if ($viewY -and -not $viewX) {
     $viewX = $viewY
 }
 
+if (
+    (-not $viewX -or -not $viewY) -and 
+    $this.Turtles
+) {
+    $MaxX, $MaxY = 0, 0
+    foreach ($turtle in $this.Turtles.Values) {
+        if ($turtle.Width -gt $MaxX) {
+            $MaxX = $turtle.Width
+        }
+        if ($turtle.Height -gt $MaxY) {
+            $MaxY = $turtle.hEIGHT
+        }
+    }
+    if ($MaxX -and -not $viewX) {
+        $viewX = [Math]::Round($MaxX)
+    }
+    if ($MaxY -and -not $viewY) {
+        $viewY = [Math]::Round($MaxY)
+    }
+}
 
-# and return the viewbox
 if ($precision) {
-    return 0, 0, $viewX, $viewY | roundToPrecision
+    return 0, 0, [Math]::Round($viewX, $precision) , [Math]::Round($viewY, $precision)
 } else {
+    # and return the viewbox
     return 0, 0, $viewX, $viewY
 }
 
@@ -9650,7 +11787,21 @@ $this | Add-Member -MemberType NoteProperty -Force -Name '.ViewBox' -Value $view
       <ScriptProperty>
         <Name>WEBP</Name>
         <GetScriptBlock>
-                        $chromiumNames = 'chromium','chrome'
+                        &lt;#
+.SYNOPSIS
+    Gets the Turtle as a WEBP
+.DESCRIPTION
+    Gets the Turtle as a WEBP.
+
+    This will only rasterize the Turtle's SVG.
+.NOTES
+    This will not work if `$env:TURTLE_BOT` is set.
+#&gt;
+if ($env:TURTLE_BOT) {
+    return 
+}
+
+$chromiumNames = 'chromium','chrome'
 foreach ($browserName in $chromiumNames) {
     $chromiumCommand = 
         $ExecutionContext.SessionState.InvokeCommand.GetCommand($browserName,'Application')
@@ -9716,6 +11867,19 @@ if ($this.'.ViewBox') {
 }
 
 $viewX = $this.Maximum.X + ($this.Minimum.X * -1)
+
+if (-not $viewX -and $this.Turtles) {
+    $Max = 0 
+    foreach ($turtle in $this.Turtles.Values) {
+        if ($turtle.Width -gt $max) {
+            $max = $turtle.Width
+        }
+    }
+    return $max
+} else {
+    return $viewX
+}
+
 return $viewX
 
 
@@ -9899,6 +12063,12 @@ foreach ($javaScriptProperty in $this.psobject.properties | Sort-Object Name) {
                     </GetScriptBlock>
       </ScriptProperty>
       <NoteProperty>
+        <Name>backward.js</Name>
+        <Value>function backward(distance) {
+    return this.forward(distance * -1)
+}</Value>
+      </NoteProperty>
+      <NoteProperty>
         <Name>forward.js</Name>
         <Value>function forward(distance) {
     return this.step(
@@ -9955,6 +12125,15 @@ foreach ($javaScriptProperty in $this.psobject.properties | Sort-Object Name) {
       <NoteProperty>
         <Name>isPenDown.js</Name>
         <Value>isPenDown: true</Value>
+      </NoteProperty>
+      <NoteProperty>
+        <Name>jump.js</Name>
+        <Value>function jump(distance) {
+    return this.penUp().step(
+        distance * Math.cos(this.heading * Math.PI / 180),
+        distance * Math.sin(this.heading * Math.PI / 180)
+    ).penDown()
+}</Value>
       </NoteProperty>
       <NoteProperty>
         <Name>max.js</Name>
@@ -10058,6 +12237,17 @@ foreach ($javaScriptProperty in $this.psobject.properties | Sort-Object Name) {
 }</Value>
       </NoteProperty>
       <NoteProperty>
+        <Name>rhombus.js</Name>
+        <Value>function rhombus(side1 = 42, side2 = 42, angle = 42) {
+    return this.
+        forward(side1).rotate(angle).
+        forward(side2).rotate(180-angle).
+        forward(side1).rotate(angle).
+        forward(side2).rotate(180-angle)
+}
+</Value>
+      </NoteProperty>
+      <NoteProperty>
         <Name>rotate.js</Name>
         <Value>function rotate(angle) { this.heading += Number(angle); return this }</Value>
       </NoteProperty>
@@ -10071,6 +12261,23 @@ foreach ($javaScriptProperty in $this.psobject.properties | Sort-Object Name) {
         _['#heading'] = 0.0
     }
     return _
+}</Value>
+      </NoteProperty>
+      <NoteProperty>
+        <Name>square.js</Name>
+        <Value>function square(size = 42) {
+    return this.polygon(42, 4)
+}</Value>
+      </NoteProperty>
+      <NoteProperty>
+        <Name>star.js</Name>
+        <Value>function star(size = 42, points = 6) {
+    let angle = 360 / Math.round(points)
+    let segmentLength = size*2/points
+    for (let n =0; n &lt; Math.abs(Math.round(points)); n++) {
+        this.rotate(angle).forward(segmentLength).rotate(angle * -1).forward(segmentLength).rotate(angle)
+    }    
+    return this
 }</Value>
       </NoteProperty>
       <NoteProperty>

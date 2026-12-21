@@ -1,7 +1,7 @@
 # Turtle
 
-<div align='center'>
-    <img src='./Examples/SierpinskiTriangle.svg' alt='SierpinskiTriangle' width='50%' />
+<div align='center' class='imagePreview'>
+    <img src='./Examples/SierpinskiTriangle.svg' alt='SierpinskiTriangle' width='420px' height='420px' />
     <br/>
     <a href='https://www.powershellgallery.com/packages/Turtle/' >
     <img src='https://img.shields.io/powershellgallery/dt/Turtle' />
@@ -35,6 +35,8 @@ This module gives you Turtle in a PowerShell.
 
 * [Amazing Examples](https://psturtle.com/Commands/Get-Turtle)
 * [A Brief History of Turtles](https://psturtle.com/History)
+
+
 ### Installing and Importing
 
 We can install Turtle from the PowerShell Gallery:
@@ -97,9 +99,9 @@ If you want to get a sense of all that Turtle can do, check out the [Get-Turtle 
 
 ### Drawing Squares
 
-<div align='center'>
+<div align='center' class='imagePreview'>
 
-<img src='./Examples/Square.svg' alt='Square' width='50%' />
+<img src='./Examples/Square.svg' alt='Square' width='420px' height='420px' />
 </div>
 
 Let's start simple, by drawing a square with a series of commands.
@@ -178,9 +180,9 @@ foreach ($n in 1..6) {
 $turtle | 
     Save-Turtle "./Hexagon.svg" 
 ~~~
-<div align='center'>
+<div align='center' class='imagePreview'>
 
-<img src='./Examples/Hexagon.svg' alt='Hexagon' width='50%' />
+<img src='./Examples/Hexagon.svg' alt='Hexagon' width='420px' height='420px' />
 </div>
 Because this Turtle generates SVG, we can also use it to create patterns.
 
@@ -191,8 +193,8 @@ Because this Turtle generates SVG, we can also use it to create patterns.
         Save-Turtle -Path ./Examples/HexagonPattern.svg -Property Pattern
 
 ~~~
-<div align='center'>
-<img src='./Examples/HexagonPattern.svg' alt='Hexagon Pattern' width='50%' />
+<div align='center' class='imagePreview'>
+<img src='./Examples/HexagonPattern.svg' alt='Hexagon Pattern' width='420px' height='420px' />
 </div>
 
 ### Drawing Fractals
@@ -244,10 +246,14 @@ Lets show the first three generations of the box fractal:
 ~~~
 
 
-<div align='center'>
-<img src='./Examples/BoxFractal1.svg' alt='Box Fractal 1' width='50%' />
-<img src='./Examples/BoxFractal2.svg' alt='Box Fractal 2' width='50%' />
-<img src='./Examples/BoxFractal3.svg' alt='Box Fractal 3' width='50%' />
+<div align='center' class='imagePreview'>
+<img src='./Examples/BoxFractal1.svg' alt='Box Fractal 1' width='420px' height='420px' />
+</div>
+<div align='center' class='imagePreview'>
+<img src='./Examples/BoxFractal2.svg' alt='Box Fractal 2' width='420px' height='420px' />
+</div>
+<div align='center' class='imagePreview'>
+<img src='./Examples/BoxFractal3.svg' alt='Box Fractal 3' width='420px' height='420px' />
 </div>
 This implementation of Turtle has quite a few built-in fractals.
 
@@ -262,13 +268,13 @@ For example, here is an example of a pattern comprised of Koch Snowflakes:
         Save-Turtle -Path ./Examples/KochSnowflakePattern.svg -Property Pattern
 
 ~~~
-<div align='center'>
-<img src='./Examples/KochSnowflakePattern.svg' alt='Snowflake Pattern' width='100%' height='50%' />
+<div align='center' class='imagePreview'>
+<img src='./Examples/KochSnowflakePattern.svg' alt='Snowflake Pattern' width='420px' height='420px'></img>
 </div>
 We can also animate the pattern, for endless variety:
 
 ~~~PowerShell
-$turtle = turtle KochSnowflake 10 4 | 
+$turtle = turtle id EndlessSnowflake KochSnowflake 10 4 | 
     Set-Turtle -Property PatternTransform -Value @{scale=0.33} |
     set-turtle -property Fill -value '#4488ff' |
     Set-Turtle -Property PatternAnimation -Value ([Ordered]@{
@@ -286,8 +292,8 @@ $turtle = turtle KochSnowflake 10 4 |
 $turtle | save-turtle -Path ./EndlessSnowflake.svg -Property Pattern
 Pop-Location
 ~~~
-<div align='center'>
-<img src='./Examples/EndlessSnowflake.svg' alt='Endless Snowflake Pattern' width='100%' height='50%' />
+<div align='center' class='imagePreview'>
+<img src='./Examples/EndlessSnowflake.svg' alt='Endless Snowflake Pattern' width='420px' height='420px' />
 </div>
 ### Turtles all the way down
 
@@ -309,7 +315,7 @@ At the most basic, let's make an inscribed circle and square:
     A simple example of turtles containing turtles
 #>
 $inscribedCircle = 
-    turtle width 42 height 42 turtles ([Ordered]@{
+    turtle id inscribedCircle width 42 height 42 turtles ([Ordered]@{
         'square' = turtle square 42 fill '#4488ff' stroke '#224488'
         'circle' = turtle circle 21 fill '#224488' stroke '#4488ff'
     })
@@ -318,12 +324,12 @@ $inscribedCircle | Save-Turtle ./InscribedCircle.svg
 $inscribedCircle | Save-Turtle ./InscribedCirclePattern.svg Pattern
 ~~~
 
-<div align='center'>
-<img src='./Examples/InscribedCircle.svg' alt='Inscribed Circle' width='100%' />
+<div align='center' class='imagePreview'>
+<img src='./Examples/InscribedCircle.svg' alt='Inscribed Circle' width='420px' height='420px' />
 </div>
 Let's see it as a pattern:
-<div align='center'>
-<img src='./Examples/InscribedCirclePattern.svg' alt='Inscribed Circle Pattern' width='100%' height='50%' />
+<div align='center' class='imagePreview'>
+<img src='./Examples/InscribedCirclePattern.svg' alt='Inscribed Circle Pattern' width='420px' height='420px' />
 </div>
 #### Behavior Modelling
 
@@ -360,7 +366,7 @@ if (-not $StepCount) {
 }
 
 # Set up our turtles.
-$followThatTurtle = turtle stroke '#4488ff' square $Size turtles ([Ordered]@{
+$followThatTurtle = turtle id FollowThatTurtle stroke '#4488ff' square $Size turtles ([Ordered]@{
     t1 = turtle teleport 0 0 stroke '#4488ff'
     t2 = turtle teleport $Size 0 stroke '#4488ff'
     t3 = turtle teleport $Size $Size stroke '#4488ff' 
@@ -394,12 +400,12 @@ $followThatTurtle.Stroke = 'transparent'
 $followThatTurtle | Save-Turtle ./FollowThatTurtlePattern.svg Pattern
 
 ~~~
-<div align='center'>
-<img src='./Examples/FollowThatTurtle.svg' alt='Follow That Turtle' width='100%' />
+<div align='center' class='imagePreview'>
+<img src='./Examples/FollowThatTurtle.svg' alt='Follow That Turtle' width='420px' height='420px' />
 </div>
 Let's see it as a pattern:
-<div align='center'>
-<img src='./Examples/FollowThatTurtlePattern.svg' alt='Follow That Turtle' width='100%' height='50%' />
+<div align='center' class='imagePreview'>
+<img src='./Examples/FollowThatTurtlePattern.svg' alt='Follow That Turtle' width='420px' height='420px' />
 </div>
 
 Now let's imagine we have four turtles in the center, and they're trying to get away from the turtles in the corners.
@@ -440,7 +446,7 @@ $midpoint = ($squareSize/2), ($squareSize/2)
 $seekerSpeed = $HiderSpeed * $SeekerSpeedRatio # (1 + (Get-Random -Min 10 -Max 50)/50) # (Get-Random -Min 1 -Max 5)
 $stepCount = $squareSize/2 * (1 + ([Math]::Abs($attackerSpeed - $evaderSpeed)))
 
-$hideAndSeek = turtle square $squareSize stroke '#4488ff' turtles ([Ordered]@{
+$hideAndSeek = turtle id hideAndSeek square $squareSize stroke '#4488ff' turtles ([Ordered]@{
     s1 = turtle teleport 0 0 stroke '#4488ff' # stroke 'red' pathclass 'red-stroke' fill red
     s2 = turtle teleport $squareSize 0 stroke '#4488ff' # stroke 'yellow' pathclass 'yellow-stroke' fill yellow
     s3 = turtle teleport $squareSize $squareSize stroke '#4488ff' # stroke 'green' pathclass 'green-stroke' fill green
@@ -494,12 +500,12 @@ $hideAndSeek | Save-Turtle ./FollowThatTurtleHideAndSeekPattern.svg Pattern
 
 if ($PSScriptRoot) { Pop-Location}
 ~~~
-<div align='center'>
-<img src='./Examples/FollowThatTurtleHideAndSeek.svg' alt='Follow That Turtle Hide And Seek' width='100%' />
+<div align='center' class='imagePreview'>
+<img src='./Examples/FollowThatTurtleHideAndSeek.svg' alt='Follow That Turtle Hide And Seek' width='420px' height='420px' />
 </div>
 Let's see it as a pattern:
-<div align='center'>
-<img src='./Examples/FollowThatTurtleHideAndSeekPattern.svg' alt='Follow That Turtle Hide And Seek Pattern' width='100%' height='50%' />
+<div align='center' class='imagePreview'>
+<img src='./Examples/FollowThatTurtleHideAndSeekPattern.svg' alt='Follow That Turtle Hide And Seek Pattern' width='420px' height='420px' />
 </div>
 
 ### Turtles in HTML

@@ -10,6 +10,11 @@ $commandsPath = Join-Path $PSScriptRoot Commands
     . $file.FullName
 }
 
+if ($global:ofs -and $Global:ofs -ne ' ') {
+    Write-Warning "Turtle requires `$ofs to be a single space for SVG serialization. Setting `$ofs to ' '."
+    $global:ofs = ' '
+}
+
 $myModule = $MyInvocation.MyCommand.ScriptBlock.Module
 $ExecutionContext.SessionState.PSVariable.Set($myModule.Name, $myModule)
 $myModule.pstypenames.insert(0, $myModule.Name)
